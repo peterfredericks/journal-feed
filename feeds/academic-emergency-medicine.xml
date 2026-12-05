@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Academic Emergency Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/academic-emergency-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in Academic Emergency Medicine</description>
+    <lastBuildDate>Sat, 05 Dec 2026 20:25:50 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Clinician and Parent Agreement With Pediatric Respiratory Assessment Measure Severity Classification in Children Receiving Bronchodilators in the Emergency Department</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70445</link>
+      <guid isPermaLink="false">pmid:43133784</guid>
+      <pubDate>Fri, 04 Dec 2026 01:33:00 +0000</pubDate>
+      <category>Academic emergency medicine : official journal of the Society for Academic Emergency Medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Categorizing asthma severity in children presenting to the emergency department (ED) is important for guiding treatment and research. The Pediatric Respiratory Assessment Measure (PRAM) is widely used; however, little is known about how its severity classification aligns with clinician and parental assessments.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; This planned secondary analysis of a multicenter prospective observational study including children aged 2 to &amp;lt; 18 years presenting to four Australian EDs and receiving bronchodilator therapy. Before treatment, clinicians classified exacerbation severity, parents rated their child&amp;#x27;s breathing difficulty, and trained research nurses collected clinical data to calculate PRAM. Agreement was evaluated using quadratic weighted kappa. Factors associated with increasing PRAM severity were examined using ordinal regression. Sensitivity analyses applied an alternative PRAM threshold for severe asthma and were restricted to children with an ED diagnosis of asthma or wheeze.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Of 711 children eligible for secondary analysis, 634 had complete pre-treatment clinician, parent and PRAM assessments. Asthma severity, assessed by calculating the PRAM from data recorded by trained research nurses, classified 323 (50.9%) children as mild, 284 (44.8%) as moderate and 27 (4.3%) as severe. Agreement with PRAM was fair for clinician rated severity (κ = 0.336, 95% CI 0.270-0.401) and slight for parent rated severity (κ = 0.164, 95% CI 0.100-0.226). Parents classified more children as severe than clinicians or PRAM (19.1% vs. 3.2% and 4.3%, respectively). In adjusted analysis, a clinician rated moderate (aOR 2.52, 95% CI 1.68-3.79) and severe grade (aOR 7.80, 95% CI 2.53-24.00) and a higher respiratory rate (aOR 1.04, 95% CI 1.02-1.06) were independently associated with increasing PRAM severity. Findings were consistent across sensitivity analyses.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Clinician assessment demonstrated fair agreement with PRAM, while parental assessment demonstrated slight agreement. These findings suggest clinician, parent, and PRAM assessments capture overlapping but distinct dimensions of acute respiratory severity and should not be considered interchangeable.&lt;/p&gt;&lt;p&gt;Gray C, Armit L, Babl FE, Dalziel SR, Borland M, O&amp;#x27;Brien S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70445&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43133784%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Physician Adoption of a Rapid Plasma-Based Biomarker Test for Mild Traumatic Brain Injury in a Level I Trauma Center</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70448</link>
+      <guid isPermaLink="false">pmid:43114768</guid>
+      <pubDate>Tue, 01 Dec 2026 01:22:00 +0000</pubDate>
+      <category>Academic emergency medicine : official journal of the Society for Academic Emergency Medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Blood biomarkers, including glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UCH-L1), have been developed to improve evaluation of mild traumatic brain injury (mTBI) in the emergency department (ED). Their clinical impact and successful implementation depend on physician adoption, which remains sparsely characterized. We evaluated real-world physician adoption of a rapid point-of-care plasma-based mTBI biomarker test and its relationship with acute neuroimaging decisions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; In this single-center prospective study, ED physicians were offered a rapid plasma-based biomarker test (Alinity TBI) during evaluation of adult patients with suspected mTBI at a Level I Trauma Center. After each eligible encounter, physicians completed a structured survey assessing decision-making and perceptions of the test. Quantitative data were analyzed using descriptive statistics, and free-text responses underwent inductive thematic analysis.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Ninety-five physician-patient encounters were analyzed. No head computed tomography (CT) scans were deferred based on biomarker test results. Physician perceptions of clinical value were mixed, with neutral ratings most common (33.7%); 36.8% and 37.9% reported high or very high perceived value for mTBI evaluation and CT reduction, respectively, and 10.5% would recommend the test. Among encounters with non-elevated biomarker results (n = 18), reasons for proceeding with CT included unfamiliarity with the test (50%), CT ordered before test result (27.8%), familiarity with CT (22.2%) and other clinical reasons (22.2%). Clinical decision rules were not utilized in 72% of encounters.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Passive ED implementation of a rapid plasma-based biomarker test for mTBI evaluation did not change imaging decisions for practicing clinicians. Limited physician adoption reflects reliance on established imaging, biomarker test turnaround times, and case-specific clinical factors. These findings highlight the need for active implementation strategies to promote integration of biomarker testing into clinical workflows, including targeted clinician education, systematic evaluation of clinician perceptions, and clearer guidelines for use to improve adoption in practice.&lt;/p&gt;&lt;p&gt;Chen Y, Pandey S, Yue JK, Addo N, Colwell CB, Eagle SR&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70448&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43114768%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Single Dose Amikacin for Uncomplicated Cystitis in the Emergency Department: A Prospective Observational Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70449</link>
+      <guid isPermaLink="false">pmid:43113596</guid>
+      <pubDate>Mon, 30 Nov 2026 22:53:00 +0000</pubDate>
+      <category>Academic emergency medicine : official journal of the Society for Academic Emergency Medicine</category>
+      <description>&lt;p&gt;Strayer RJ, Chen A, Hossain R, Likourezos A, Motov S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70449&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43113596%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rethinking Febrile Infant Guidelines for Low-Resource Settings</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70451</link>
+      <guid isPermaLink="false">pmid:43113589</guid>
+      <pubDate>Mon, 30 Nov 2026 22:53:00 +0000</pubDate>
+      <category>Academic emergency medicine : official journal of the Society for Academic Emergency Medicine</category>
+      <description>&lt;p&gt;Pastorino A, Bonavina MV, Hagos E, Bressan S, Bellini T&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70451&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43113589%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Digital Rumack-Matthew Nomogram Application Improves Classification Accuracy and User Experience: A Crossover Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70446</link>
+      <guid isPermaLink="false">pmid:43104262</guid>
+      <pubDate>Fri, 27 Nov 2026 23:36:00 +0000</pubDate>
+      <category>Academic emergency medicine : official journal of the Society for Academic Emergency Medicine</category>
+      <description>&lt;p&gt;Riviello CD, Chen RJ, Singer MF, Pun JF, Stewart JD, Walsh SJ&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1111%2Facem.70446&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43104262%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

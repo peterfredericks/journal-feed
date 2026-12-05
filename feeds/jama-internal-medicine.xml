@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JAMA Internal Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/jama-internal-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in JAMA Internal Medicine</description>
+    <lastBuildDate>Sat, 05 Dec 2026 20:25:50 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>How Long Should Patients With Osteoporosis Taking Denosumab Wait Between Last Dose and a Dental Procedure?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6217</link>
+      <guid isPermaLink="false">pmid:43111811</guid>
+      <pubDate>Mon, 30 Nov 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Grady D, Ferraro NF, Schafer AL, Inouye SK&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6217&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111811%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Generative Artificial Intelligence and Clinical Reasoning</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5426</link>
+      <guid isPermaLink="false">pmid:43111809</guid>
+      <pubDate>Mon, 30 Nov 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Generative artificial intelligence (AI) and large language models (LLMs) are entering clinical practice faster than the evidence or training needed to use them safely. Frontier models now outperform physicians on demanding clinical reasoning tasks in controlled evaluations, yet randomized clinical trials have shown that giving physicians access to these tools does not reliably improve clinical decision-making. Existing AI competency frameworks emphasize technical literacy, but not the clinical reasoning vulnerabilities that arise when physicians and models reason together. The central risk lies not in the model alone but at the physician-AI interface.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Observations:&lt;/b&gt; Synthesizing the clinical reasoning and AI evaluation literatures, this article examines cognitive failure patterns at the physician-AI interface: fluency and overconfidence, anchoring and availability, automation bias, sycophancy and confirmation bias, and errors of omission. Drawn from cognitive psychology, human factors, machine learning, and AI alignment, these modes arise through different mechanisms but converge on similar errors that compound at their interaction. The human mechanism, AI behavior, and evidence on their interaction are described, paired with a practical microskill designed to safeguard reasoning at the point of physician-AI interaction, with corresponding design-level and system-level safeguards for developers and health systems. Systematic gaps in the AI evidence base, including the near-exclusive reliance on accuracy metrics and disconnect between benchmark performance and clinical safety, are also examined.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; The greatest risk of clinical AI is miscalibrated trust at the physician-AI interface, ie, a physician not noticing when the model errs, or discarding the corrections it gets right, because the failures that produce human diagnostic error reappear in the tools used to prevent them. As AI moves from advisory chatbots to agentic systems embedded in the electronic health record, attention to these failure modes, and the reasoning habits and system-level safeguards they demand, becomes essential to safe practice.&lt;/p&gt;&lt;p&gt;Brode WM&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5426&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111809%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Outcome-Defined Cases and ED Transfers in PROMPT-LTC</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5484</link>
+      <guid isPermaLink="false">pmid:43111805</guid>
+      <pubDate>Mon, 30 Nov 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Hao X, Shi Z&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5484&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111805%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Essential Microskills at the Clinician-AI Boundary</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6416</link>
+      <guid isPermaLink="false">pmid:43111794</guid>
+      <pubDate>Mon, 30 Nov 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Shi S, Gross CP, Grady D&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6416&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111794%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Outcome-Defined Cases and ED Transfers in PROMPT-LTC-Reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5487</link>
+      <guid isPermaLink="false">pmid:43111793</guid>
+      <pubDate>Mon, 30 Nov 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Kandel C, Powis J, Leis JA&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5487&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111793%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tombstone-Appearing ST-Segment Elevation in a Patient Receiving Hemodialysis</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5943</link>
+      <guid isPermaLink="false">pmid:43111788</guid>
+      <pubDate>Mon, 30 Nov 2026 11:32:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This case report describes a woman in her 50s receiving hemodialysis who presented with sinus rhythm with tombstone-appearing ST-segment elevation, absence of ischemic chest pain, lack of wall motion abnormalities, and a left forearm arteriovenous fistula underlying the left-arm electrode.&lt;/p&gt;&lt;p&gt;Zheng Q, Sun L&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5943&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111788%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Time Since Last Denosumab Dose and Jaw Osteonecrosis Risk After Tooth Extraction in Osteoporosis</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6220</link>
+      <guid isPermaLink="false">pmid:43111787</guid>
+      <pubDate>Mon, 30 Nov 2026 11:32:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Denosumab is a cornerstone of osteoporosis treatment but is associated with an increased risk of medication-related osteonecrosis of the jaw (MRONJ) following dental procedures. Guidelines recommend delaying elective dental procedures after a dose of denosumab, but the optimal duration of delay is uncertain. The optimal approach requires balancing a decreased risk of MRONJ related to a longer delay against the potential increased risk of fractures.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To evaluate the association of time since the last dose of denosumab with risk for MRONJ and osteoporotic fractures after tooth extraction and whether risk for MRONJ differs by documented prior bisphosphonate exposure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design, setting, and participants:&lt;/b&gt; This cohort study included Korean National Health Insurance Service data from patients with osteoporosis undergoing tooth extraction after denosumab therapy between 2010 and 2022. Eligible participants were aged 65 years or older diagnosed with osteoporosis who had received at least 1 prescription for denosumab during the study period. Data were analyzed from May 2025 to August 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Exposures:&lt;/b&gt; Time since last denosumab dose at tooth extraction, categorized as 90 days or less (reference group), 91 to 150 days, 151 to 210 days, 211 to 270 days, and more than 270 days.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Main outcomes and measures:&lt;/b&gt; MRONJ (primary outcome) and vertebral and nonvertebral fractures (secondary outcomes). Adjusted hazard ratios (aHRs) were estimated using Cox proportional hazards models adjusted for age, sex, economic status, Charlson Comorbidity Index, and cumulative antiresorptive exposure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 42 403 patients (mean [SD] age, 75.3 [6.5] years; 39 208 women [92.5%]), 606 had MRONJ (median [IQR] follow-up, 1.80 [1.34-2.62] years). Compared with extraction within 90 days of the last dose of denosumab (206 events among 9327 patients), risk was similar at 91 to 150 days (142 events among 6918 patients; aHR, 0.93 [95% CI, 0.75-1.15]), significantly lower at 151 to 210 days (108 events among 6890 patients; aHR, 0.71 [95% CI, 0.56-0.90]), lower still at 211 to 270 days (56 events among 4816 patients; aHR, 0.41 [95% CI, 0.29-0.56]), and lowest beyond 270 days (94 events among 14 452 patients; aHR, 0.28 [95% CI, 0.22-0.36]). The pattern of reduced risk over time was similar in those with and without prior bisphosphonate exposure. Vertebral and nonvertebral fracture risk was not increased in any interval up to 9 months.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; In this cohort study, among patients with osteoporosis treated with denosumab, compared with extraction within 90 days, risk for MRONJ began to decrease at 5 to 7 months since the last dose of denosumab and decreased progressively over time with no evidence of increased fracture risk up to 9 months after the last dose.&lt;/p&gt;&lt;p&gt;Kong SH, Jee Y, Oh J, Lee HJ, Kim SH, Park JH&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6220&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43111787%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
