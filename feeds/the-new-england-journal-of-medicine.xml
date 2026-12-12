@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEJM</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/the-new-england-journal-of-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in NEJM</description>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:21 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMoa2600885</link>
+      <guid isPermaLink="false">pmid:43159668</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Whether azithromycin prophylaxis is effective in preventing Vibrio cholerae infection among household contacts of patients with cholera is uncertain.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; We conducted a double-blind, household-randomized, placebo-controlled trial in Bangladesh involving children 1 to 15 years of age who were household contacts of patients with acute watery diarrhea and a positive rapid test for V. cholerae O1. Participants were randomly assigned by household to receive a single dose of azithromycin or placebo. The primary outcome was culture-confirmed infection within 7 days after dose administration. Antimicrobial resistance was assessed by susceptibility testing of incident V. cholerae isolates and metagenomic profiling of resistance genes in stool at baseline, on day 4, and at 6 months.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; We enrolled 402 households that included 627 children; 314 children were in households assigned to the azithromycin group, and 313 were in households assigned to the placebo group. V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P&amp;lt;0.001). Among children with a negative culture status at baseline, infection developed in 1 of 274 (0.4%) in the azithromycin group and in 29 of 264 (11.0%) in the placebo group (hazard ratio, 0.03; 95% CI, 0.00 to 0.24). No azithromycin-resistant V. cholerae infections occurred. Azithromycin administration resulted in an increase in fecal macrolide-resistance genes and decreases in genes for resistance to aminoglycosides, beta-lactams, and fluoroquinolones at day 4; no substantial between-group differences in the abundance of resistance genes were present at 6 months. No immediate postintervention reactions resulting in medical intervention occurred; one serious adverse event in the azithromycin group was considered by the investigator to be unrelated to the trial regimen.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; Among children who were household contacts of patients with cholera, a single dose of azithromycin resulted in a significantly lower risk of V. cholerae infection than placebo. Changes in the abundance of resistance genes appeared to be transient. (Funded by the Eunice Kennedy Shriver National Institute of Child Health and Human Development; ClinicalTrials.gov number, NCT04326478.).&lt;/p&gt;&lt;p&gt;Akter A, Rao SR, Bhuiyan MTR, Chac D, Ahmmed F, Slater DM&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMoa2600885&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159668%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Functional Coronary Angiography in STEMI. Reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283</link>
+      <guid isPermaLink="false">pmid:43159665</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Biscaglia S, Erriquez A, Campo G&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159665%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Functional Coronary Angiography in STEMI</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283</link>
+      <guid isPermaLink="false">pmid:43159664</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Skalidis I, Togni M, Cook S&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159664%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Functional Coronary Angiography in STEMI</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283</link>
+      <guid isPermaLink="false">pmid:43159663</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Magouliotis DE, Sicouri S, Ramlawi B&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613283&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159663%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. Reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946</link>
+      <guid isPermaLink="false">pmid:43159662</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Vafai SB, Flight PA, Kathiresan S&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159662%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946</link>
+      <guid isPermaLink="false">pmid:43159661</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Fan J, Zhao S, Zhang K&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159661%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946</link>
+      <guid isPermaLink="false">pmid:43159660</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Delrue C, Speeckaert MM&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159660%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946</link>
+      <guid isPermaLink="false">pmid:43159659</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Groothof D, Bakker SJL, Gans ROB&lt;br/&gt;Letter, Comment&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2612946&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159659%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2602781</link>
+      <guid isPermaLink="false">pmid:43159658</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Schlingmann KP, Halwish MI, Mansouri M, Hernando N, Beck BB, Thiele H&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2602781&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159658%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613590</link>
+      <guid isPermaLink="false">pmid:43159657</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Zhang T, Zhao Y, Liu L, Wu H, Xue J&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMc2613590&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159657%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2612937</link>
+      <guid isPermaLink="false">pmid:43159656</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Schett G, June C&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2612937&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159656%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Valve before the Stent - Sequencing Coronary Revascularization and TAVI</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2612574</link>
+      <guid isPermaLink="false">pmid:43159655</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Kapadia SR&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2612574&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159655%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Perioperative Enfortumab Vedotin in Bladder Cancer</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2613109</link>
+      <guid isPermaLink="false">pmid:43159654</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Bedke J&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMe2613109&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159654%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMcpc2603188</link>
+      <guid isPermaLink="false">pmid:43159653</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Sarma AA, Kozak BM, Chatur S, Mehla P, Langer NB, Fisch AS&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMcpc2603188&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159653%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mature Cystic Teratoma of the Ovary</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMicm2611291</link>
+      <guid isPermaLink="false">pmid:43159652</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Xie P, Zhang X&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMicm2611291&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159652%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Coronary-Artery Bypass Grafting</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMra2516382</link>
+      <guid isPermaLink="false">pmid:43159651</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have a marked and durable reduction of symptoms and improvement in quality of life. Technical variations such as the use of multiple arterial grafts, no-touch harvesting of the saphenous vein, and off-pump and minimally invasive approaches have not consistently translated into improved clinical outcomes. There is an urgent need for improved results of coronary surgery in women and non-White patients and for more data from low-income countries.&lt;/p&gt;&lt;p&gt;Gaudino M, Sandner S&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMra2516382&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43159651%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMoa2611997</link>
+      <guid isPermaLink="false">pmid:43158512</guid>
+      <pubDate>Wed, 09 Dec 2026 09:33:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; In a phase 3, open-label trial conducted at 71 centers in China, we randomly assigned, in a 1:1 ratio, patients with untreated, unresectable recurrent or metastatic triple-negative breast cancer to receive sacituzumab tirumotecan or investigator&amp;#x27;s choice of chemotherapy. Randomization was stratified according to the disease-free interval and presence or absence of liver metastases. Eligible patients had a programmed death ligand 1 (PD-L1) combined positive score of less than 10 or a score of 10 or higher with recurrence after programmed cell death 1 or PD-L1 inhibitor treatment for early-stage disease. The primary end points were progression-free survival as assessed by blinded independent central review and overall survival. The primary progression-free survival analysis used a hypothetical strategy for handling subsequent anticancer therapy. We report results of the first planned interim analysis (prespecified significance boundaries, 0.0027 for progression-free survival and 0.0001 for overall survival).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 537 patients who underwent randomization (267 to sacituzumab tirumotecan and 270 to chemotherapy), 536 (99.8%) had a PD-L1 combined positive score of less than 10. At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% confidence interval [CI], 0.32 to 0.52; P&amp;lt;0.001); results were similar in a prespecified supplementary analysis based on a treatment-policy strategy (hazard ratio, 0.41; 95% CI, 0.32 to 0.52). Overall survival data were immature at this interim analysis. The incidence of grade 3 or higher adverse events was 53.6% with sacituzumab tirumotecan and 56.3% with chemotherapy. With sacituzumab tirumotecan, grade 3 or higher decreased neutrophil count and stomatitis occurred in 36.7% and 11.6% of patients, respectively. The incidence of treatment-related ocular-surface events was 31.5% with sacituzumab tirumotecan, including one grade 3 event (in 0.4%). Adverse events led to discontinuation of sacituzumab tirumotecan in 1.5% of patients and of chemotherapy in 2.3%.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; Sacituzumab tirumotecan resulted in significantly longer progression-free survival than chemotherapy among patients with previously untreated advanced triple-negative breast cancer. (Funded by Sichuan Kelun-Biotech Biopharmaceutical; OptiTROP-Breast03 ClinicalTrials.gov number, NCT06279364.).&lt;/p&gt;&lt;p&gt;Fan L, Li H, Liu X, Zhang Q, Liu Y, Cui J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMoa2611997&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43158512%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bring Back the Storytellers</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2610481</link>
+      <guid isPermaLink="false">pmid:43147047</guid>
+      <pubDate>Mon, 07 Dec 2026 09:44:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Kassirer JP, Verghese A, Horwitz RI&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2610481&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147047%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond a Single Tragedy - Rethinking Postpartum Care in the United States</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2613252</link>
+      <guid isPermaLink="false">pmid:43147046</guid>
+      <pubDate>Mon, 07 Dec 2026 09:43:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Sultan P&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2613252&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147046%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Covering Clinical Trial Costs - Challenging Proposed Boundaries</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2612545</link>
+      <guid isPermaLink="false">pmid:43147043</guid>
+      <pubDate>Mon, 07 Dec 2026 09:43:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Singhal U, Stensland KD, Unger JM, Morgan TM&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMp2612545&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147043%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Chemical Ocular Injury from Acid</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMicm2609707</link>
+      <guid isPermaLink="false">pmid:43147033</guid>
+      <pubDate>Mon, 07 Dec 2026 09:42:00 +0000</pubDate>
+      <category>The New England journal of medicine</category>
+      <description>&lt;p&gt;Han S, Wang T&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1056%2FNEJMicm2609707&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147033%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

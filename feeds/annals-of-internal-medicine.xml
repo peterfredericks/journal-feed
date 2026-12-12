@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Annals of Internal Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/annals-of-internal-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in Annals of Internal Medicine</description>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:21 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Correction: Glucagon-like Peptide-1 Receptor Agonists and Risk for Ischemic Optic Neuropathy</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04733</link>
+      <guid isPermaLink="false">pmid:43148166</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04733&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148166%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Updating Reviews to a Demand-Driven Model of Evidence Synthesis</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04428</link>
+      <guid isPermaLink="false">pmid:43148165</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Akl EA, Khabsa J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04428&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148165%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Summary for Patients: Mortality Risk From Compound Heat and Fire Air Pollution in the Contiguous United States</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02412-PS</link>
+      <guid isPermaLink="false">pmid:43148164</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02412-PS&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148164%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02412</link>
+      <guid isPermaLink="false">pmid:43148163</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; More frequent, intense heat and fires present a growing public health threat. Yet, mortality risk from compound heat and fire remains poorly understood.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To evaluate short-term mortality risk for fire-polluted days and compound heat-fire days.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design:&lt;/b&gt; Aggregated time series.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Setting:&lt;/b&gt; 3103 counties in the contiguous United States.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Patients:&lt;/b&gt; 34 649 028 deaths occurring in the study U.S. counties (2008 to 2020).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements:&lt;/b&gt; Heat days were defined by daily mean temperature greater than or equal to the 80th county-specific percentile, and fire-polluted days were defined by fire particulate matter 2.5 (PM2.5) or ozone (O3) greater than or equal to the 90th national percentile. County-specific quasi-Poisson regression was done, and meta-regression was then used to pool county-specific estimates.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; The relative risk (RR) of short-term mortality for each fire-polluted day was 1.04 (95% CI, 1.02 to 1.06) on PM2.5 fire days and 1.03 (CI, 1.01 to 1.04) on O3 fire days based on the same-day exposure. For fire pollution plus heat, short-term mortality risk was even higher than for PM2.5 fire-only days (interaction RR, 1.11 [CI, 1.08 to 1.14]) and for O3 fire-only days (interaction RR, 1.21 [CI, 1.17 to 1.26]). The average annual death rate per 100 000 persons was 2.69 for PM2.5 fire days and 2.05 for O3 fire days, but heat-fire interactions added 1.31 and 2.10 more deaths, respectively. From 2008 to 2020, it was estimated that 8600 deaths were due annually to PM2.5 fire days and 6560 deaths to O3-related fire days. The heat-fire interaction added 4200 deaths annually to the PM2.5 heat-fire days and 6700 deaths to the O3-related heat-fire days. Analyses of circulatory and respiratory deaths showed increased mortality in association with fire days and heat-fire interactions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Limitation:&lt;/b&gt; Population-level analyses cannot directly inform individual-level decision making.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Heat and fire air pollution have synergistic effects on short-term mortality risk. Integrated multihazard public health strategies are needed to address compound climate exposures.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Primary funding source:&lt;/b&gt; None.&lt;/p&gt;&lt;p&gt;Chu L, Wei J, Guo Y, Chen K&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02412&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148163%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Peter Hotez discusses tropical diseases, vaccine talking points</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04943-IM</link>
+      <guid isPermaLink="false">pmid:43148162</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Butterfield S&lt;br/&gt;News&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04943-IM&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148162%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evolution of the Amount and Certainty of Evidence in Cochrane Systematic Reviews of Interventions After an Update : A Large-Scale Meta-epidemiologic Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01602</link>
+      <guid isPermaLink="false">pmid:43148161</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; To what extent systematic review updates add studies or improve certainty remains unclear.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To quantify changes in amount and certainty of evidence across Cochrane review updates.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design:&lt;/b&gt; Meta-epidemiologic study.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Setting:&lt;/b&gt; Cochrane Database of Systematic Reviews. Intervention reviews with updated summary-of-findings (SoF) tables.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Patients:&lt;/b&gt; No patients or members of the public were involved in this research.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements:&lt;/b&gt; Data were extracted using web scraping and large language models (LLMs) with human verification of samples. For eligible PICOs (population, intervention, comparison, outcome), the number of included studies and GRADE (Grading of Recommendations Assessment, Development and Evaluation) certainty across consecutive review versions was compared.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 946 included reviews with 1144 updates, we identified 8380 updated PICOs with a median of 2 included studies (Q1 to Q3, 1 to 4). The median time between versions was 3.9 years (Q1 to Q3, 2.6 to 5.7 years). Overall, 60% (n = 682) of updated reviews had at least 1 PICO gaining studies. Among the 5194 PICOs assessed in these 682 reviews, 49% (n = 2546) gained new studies. Initially, 25% of PICOs had moderate and 8% high certainty. After updating, certainty of evidence remained unchanged for 74% of PICOs, improved for 12%, and decreased for 14%. At the review level, 39% had no certainty changes for any updated PICO, 39% had at least 1 upgrade, and 22% had downgrades without upgrade. We found no clear time threshold for updating.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Limitations:&lt;/b&gt; Findings may not generalize to older reviews without SoF tables. Certainty changes may reflect evolving assessment practices; data were extracted using LLM with human verification of samples.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Updates often added studies, but gains were uneven across PICOs and did not necessarily increase certainty. Unchanged or lower certainty does not necessarily imply that an update added no useful information. Our findings do not establish an optimal updating interval.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Primary funding source:&lt;/b&gt; None.&lt;/p&gt;&lt;p&gt;Starck T, Ravaud P, Boutron I&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01602&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148161%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ACP Supports Respiratory Season Vaccination of Children and Adults</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04684</link>
+      <guid isPermaLink="false">pmid:43148160</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Hopkins RH Jr&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04684&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148160%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When Heat Meets Fire: The Compounding Toll on Mortality Risks and Case for Public Health Action</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04385</link>
+      <guid isPermaLink="false">pmid:43148159</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Schwarz L, Chen C&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04385&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148159%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Would You Treat This Patient With Chronic Constipation? Grand Rounds Discussion From Beth Israel Deaconess Medical Center</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-03158</link>
+      <guid isPermaLink="false">pmid:43148158</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Constipation is defined by difficult or infrequent passage of stool, hardness of stool, or a feeling of incomplete evacuation that may occur in isolation or due to another underlying disorder. Chronic idiopathic constipation (CIC) is a common disorder occurring in approximately 26% of men and 34% of women older than 65 years. In 2023, the American Gastroenterological Association and the American College of Gastroenterology issued a joint evidence-based clinical practice guideline on the pharmacologic management of CIC in adults. Nonpharmacologic therapies include dietary (increased fluid and fiber intake) and behavioral (increased exercise) changes. Pharmacologic options include over-the-counter (OTC) and prescription medications, such as polyethylene glycol, secretagogues, and prokinetic agents. In these rounds, 2 experts (a geriatrician and a gastroenterologist) discuss what they would recommend for our patient, Mr. J, an 81-year-old man with constipation. In addition, they answer the following questions: What lifestyle changes, supplements, and OTC medications do you recommend for an older adult with CIC, and how effective are these methods? For an older adult with CIC in whom first-line interventions fail, what classes of prescription medications are available, what factors affect medication selection, and how well do these medications work? For an older adult with CIC who is not responding to lifestyle changes and medications, when should further testing and/or referral to a gastroenterologist be considered?&lt;/p&gt;&lt;p&gt;Burns RB, Lubinski BL, Pasricha TS, Skorupa T&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-03158&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148158%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>It Is Time to Reconsider Medical Aid in Dying</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-03786</link>
+      <guid isPermaLink="false">pmid:43148157</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Goldenberg DL&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-03786&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148157%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Lancet</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/lancet-london-england.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in The Lancet</description>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:21 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902365-2</link>
+      <guid isPermaLink="false">pmid:43172233</guid>
+      <pubDate>Fri, 11 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 mg (intravenous) every 4 weeks or standard available therapy (carfilzomib plus dexamethasone; selinexor plus bortezomib and dexamethasone; or elotuzumab plus pomalidomide and dexamethasone) according to approved administration schedules and local practices. Randomisation was stratified by number of previous lines of therapy (two vs three or more); International Staging System stage at study entry (stage I or II vs stage III) as assessed by the investigator; and geographical region (North America vs Europe vs other). Within each of the 12 strata, patients were randomly assigned 1:1 using permuted blocks of size four. The dual primary endpoints were overall response and progression-free survival per independent review committee, assessed in all randomly assigned patients. Safety was assessed in all randomly assigned participants who received at least one dose of study drug. This study is registered with ClinicalTrials.gov, NCT06158841, and is ongoing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Findings:&lt;/b&gt; Between June 2, 2024, and March 5, 2026, 498 patients were screened for eligibility, 393 of whom were randomly assigned to etentamig (n=196) or standard available therapy (n=197). 207 (53%) of 393 patients were male and 186 (47%) were female; 254 (65%) patients were White, 107 (27%) were Asian, 24 (6%) were Black or African American, and eight (2%) were other races. At 11·4 months (IQR 7·7-15·2) median follow-up, both primary endpoints were met. Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91]) in the standard available therapy group (rate difference 28·3 percentage points [95% CI 18·48-37·46]; p&amp;lt;0·0001). Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p&amp;lt;0·0001). Among treated patients, grade 3 or 4 adverse events occurred in 138 (71%) of 195 patients with etentamig and 115 (60%) of 193 patients with standard available therapy; the most haematological common grade 3 or 4 events were neutropenia (75 [38%] vs 29 [15%]) and anaemia (28 [14%] vs 35 [18%]), respectively. Grade 3 or 4 infections occurred in 54 (28%) of 195 patients in the etentamig group and 37 (19%) of 193 patients in the standard available therapy group. Serious treatment-emergent adverse events occurred in 101 (52%) of 195 patients with etentamig and 78 (40%) of 193 patients with standard available therapy; the most frequent serious adverse events were cytokine release syndrome (31 [16%] vs zero) and pneumonia (24 [12%] vs 17 [9%]), respectively. Five (3%) of 195 patients in the etentamig group and 11 (6%) of 193 in the standard available therapy group died from treatment-emergent adverse events. Among 113 patients who received a single etentamig step-up dose, 32 (28%) had cytokine release syndrome, without any grade 3 or worse events.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy. Robust efficacy was accompanied by clinically important toxic effects that were manageable with appropriate monitoring and supportive care. Data support etentamig as a potential treatment option in the relapsed or refractory multiple myeloma setting.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Funding:&lt;/b&gt; AbbVie.&lt;/p&gt;&lt;p&gt;Kumar S, Manteca MVM, Costa LJ, Midha S, Pianko MJ, Dimopoulos MA&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902365-2&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43172233%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902445-1</link>
+      <guid isPermaLink="false">pmid:43172232</guid>
+      <pubDate>Fri, 11 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;van de Donk NWCJ, Mohan M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902445-1&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43172232%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From surviving to thriving: fourth report of the Lancet Commission on Investing in Health</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902355-X</link>
+      <guid isPermaLink="false">pmid:43166527</guid>
+      <pubDate>Thu, 10 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Jamison DT, Chang AY, Chen S, Horton R, Salti N, Wang H&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902355-X&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166527%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Global adoption of a new universal definition of myocardial infarction</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902414-1</link>
+      <guid isPermaLink="false">pmid:43166526</guid>
+      <pubDate>Thu, 10 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Thurston AJF, Lindahl B, Zaman S, Newby LK, Mills NL&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902414-1&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166526%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Department of Error</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902469-4</link>
+      <guid isPermaLink="false">pmid:43166515</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902469-4&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166515%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Department of Error</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902470-0</link>
+      <guid isPermaLink="false">pmid:43166514</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902470-0&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166514%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Department of Error</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902468-2</link>
+      <guid isPermaLink="false">pmid:43166513</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902468-2&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166513%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Department of Error</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902467-0</link>
+      <guid isPermaLink="false">pmid:43166512</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902467-0&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166512%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The RATE trial: anticoagulation during ECMO - Authors&#x27; reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902289-0</link>
+      <guid isPermaLink="false">pmid:43166511</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;van Minnen O, Lansink-Hartgring AO, van den Bergh WM, Dutch ECLS Study Group&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902289-0&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166511%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The RATE trial: anticoagulation during ECMO</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2901994-X</link>
+      <guid isPermaLink="false">pmid:43166510</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Téllez A, Díaz-Ricart M, Castro P, Bastida C&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2901994-X&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166510%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The RATE trial: anticoagulation during ECMO</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2901993-8</link>
+      <guid isPermaLink="false">pmid:43166509</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Erdoes G, Mazzeffi MA, Koster A, Frere C&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2901993-8&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166509%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HIV as an overlooked modifier of sickle cell disease</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902120-3</link>
+      <guid isPermaLink="false">pmid:43166508</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Bibas M, Gagliardini R, Mazzotta V&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902120-3&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166508%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HIV as an overlooked modifier of sickle cell disease - Authors&#x27; reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902339-1</link>
+      <guid isPermaLink="false">pmid:43166507</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Colombatti R, Jastaniah W, Makani J, Donà D, Andemariam B&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902339-1&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166507%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Greece is getting its doctors back. Now what?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902371-8</link>
+      <guid isPermaLink="false">pmid:43166506</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Moris D, Ktistakis NT, Drosatos K&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902371-8&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166506%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Drug-related deaths in Scotland: more urgency required</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902369-X</link>
+      <guid isPermaLink="false">pmid:43166505</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Matheson C, McAuley A, Buxton J, Hickman M&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902369-X&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166505%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WHO Disability Health Equity Network: road to 2030 and beyond</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902367-6</link>
+      <guid isPermaLink="false">pmid:43166504</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Kamenov K, Gréaux M, Williamson C, Fones G&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902367-6&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166504%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nathaniel Pierce</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902465-7</link>
+      <guid isPermaLink="false">pmid:43166503</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Green A&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902465-7&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166503%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Critical interculturality: an Indigenous Yanomami woman with fever in Brazil</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902464-5</link>
+      <guid isPermaLink="false">pmid:43166502</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Dumont É, Opoxina C, Moura M, Macedo VM, Holmes SM, Queiroz MM&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902464-5&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166502%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Margaret Kruk: a health systems thinker</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902462-1</link>
+      <guid isPermaLink="false">pmid:43166501</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;McLellan F&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902462-1&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166501%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Offline: How to defeat diabetes</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902506-7</link>
+      <guid isPermaLink="false">pmid:43166500</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Horton R&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902506-7&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166500%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Survodutide and the heart: cardiovascular safety established but MACE reduction unproven</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902309-3</link>
+      <guid isPermaLink="false">pmid:43166499</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Carbone F, Montecucco F&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902309-3&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166499%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Health and science after the US midterm elections</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902505-5</link>
+      <guid isPermaLink="false">pmid:43166498</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;The Lancet&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902505-5&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166498%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ending violence against women: focusing on early intervention and prevention with boys and men</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902405-0</link>
+      <guid isPermaLink="false">pmid:43160238</guid>
+      <pubDate>Wed, 09 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Flood M, Dembele L, Hegarty K&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902405-0&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43160238%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reforming the global health architecture for true country ownership</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902409-8</link>
+      <guid isPermaLink="false">pmid:43160237</guid>
+      <pubDate>Wed, 09 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Merson M, Ratevosian J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902409-8&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43160237%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pathway to harm: health effects of third-country removals</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902404-9</link>
+      <guid isPermaLink="false">pmid:43148586</guid>
+      <pubDate>Mon, 07 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Lyons C, Heisler M, Shah PK, Cuneo CN&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902404-9&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148586%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

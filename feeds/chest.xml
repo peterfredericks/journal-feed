@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CHEST</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/chest.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in CHEST</description>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:21 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>High Frequency of Bronchiectasis after Chimeric Antigen Receptor T-Cell Therapy Potentially Associated with Hypogammaglobulinemia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.040</link>
+      <guid isPermaLink="false">pmid:43172355</guid>
+      <pubDate>Fri, 11 Dec 2026 19:12:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Chimeric antigen receptor T-cell (CAR-T) therapy is increasingly utilized for lymphoid malignancies. Immunologic impairment and infections are well-recognized and serious complications. However, bronchiectasis has not been well described.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; What is the frequency of bronchiectasis after CAR-T therapy? Is low immunoglobulin G (IgG) after CAR-T associated with an increased risk of bronchiectasis?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; Using a retrospective cohort (2016-2025) at a single high-volume cancer center, we aimed to (a) define the frequency and characteristics of bronchiectasis after CAR-T therapy, and (b) determine whether low IgG after CAR-T therapy is associated with bronchiectasis. Bronchiectasis was defined by consensus radiographic and clinical criteria.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Of 887 patients who received CAR-T therapy, 75 (8.5%) had bronchiectasis. Forty-eight (64.0%) patients met criteria after CAR-T therapy. Of previously unaffected patients, the estimated incidence of bronchiectasis at 4 years after CAR-T therapy was 9.1% (95% CI 6.2-12.0%), with an estimated annual prevalence of 10.4% (95% CI 7.9-13.2%) in 2024. Sixty-eight (90.7%) patients with bronchiectasis had radiographically severe disease. Inhaled antibiotics, long-term azithromycin, or airway clearance therapies were prescribed to 21 (28.0%) patients. Pseudomonas aeruginosa and Haemophilus influenzae were the most commonly identified bacteria in respiratory cultures. In extended Cox proportional hazards analysis accounting for confounders, lower nadir IgG below 700 mg/dL was associated with an increased risk of bronchiectasis (hazard ratio 1.32, 95% CI 1.11-1.58, P = .002). IgG of less than 200 mg/dL was particularly associated with incident bronchiectasis.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; Bronchiectasis occurs frequently after CAR-T therapy, and hypogammaglobulinemia may be a modifiable risk factor.&lt;/p&gt;&lt;p&gt;Epstein DJ, Lai YK, Marmor M, Mirza AA, Uemura R, Guo HH&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.040&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43172355%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Automated Deep Learning Classification of Diffuse Cystic Lung Disease on Chest CT</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.045</link>
+      <guid isPermaLink="false">pmid:43166793</guid>
+      <pubDate>Thu, 10 Dec 2026 19:17:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Diffuse cystic lung diseases (DCLDs) are rare and frequently misclassified as emphysema on CT, delaying subtype-specific management.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; Can a deep learning model distinguish DCLD from emphysema and on chest CT, and how does it perform externally?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; In this multicenter retrospective study, chest CT scans acquired between 1995 and 2023 at five expert centers and from the COPDGene study were analyzed. A convolutional neural network (EfficientNet-B2) combined with a random forest classifier was developed using 285 radiologist-annotated scans (training, n = 196; validation, n = 30; testing, n = 59) then applied in blinded fashion to an independent non-annotated external cohort. Performance was assessed at the patient level with 95% CIs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Of 446 patients with DCLDs (mean age 49.2 years; 77% female), 329 were analyzed. In internal testing, accuracy was 94.9% (95% CI, 86.1%-98.3%), and all 18 DCLD cases were identified. In external validation (DCLD n=248; emphysema n=1,029), DCLD sensitivity was 70.2% (95% CI, 64.2%-75.5%), specificity was 98.0% (95% CI, 96.9%-98.7%), and positive predictive value was 89.2% (95% CI, 84.1%-92.8%); the area under the receiver operating characteristic curve (AUC) was 0.92 (95% CI, 0.89-0.94). The model identified DCLD in 16 of 28 patients (57%) on CT scans acquired at least 1 year before clinical diagnosis.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; A deep learning model distinguished DCLD from emphysema with high specificity but moderate sensitivity, supporting its use as a rule-in tool to prompt specialist referral. A negative result does not exclude DCLD.&lt;/p&gt;&lt;p&gt;Donnelly R, O&amp;#x27;Malley D, McCarthy N, Noonan K, Hearne R, Wang B&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.045&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166793%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Changes in the Association Between Ambient Particulate Matter and Severe COPD Exacerbations During the COVID-19 Pandemic: A Nationwide Case-Crossover Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.008</link>
+      <guid isPermaLink="false">pmid:43166792</guid>
+      <pubDate>Thu, 10 Dec 2026 19:17:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Particulate matter (PM) is a well-established extrinsic risk factor for chronic obstructive pulmonary disease (COPD) exacerbations. Pandemic-related restrictions and changes in behavior may have altered exposure to PM.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; Did the short-term association between ambient PM concentrations and severe COPD exacerbations differ between the pre-pandemic and pandemic periods?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; We conducted a nationwide time-stratified case-crossover study using data from the Korean National Health Insurance Service database (2010-2022). Severe exacerbations were defined as emergency department visits or hospitalizations accompanied by systemic corticosteroid or antibiotic use. PM-associated risks were compared between the pre-pandemic and pandemic periods, and relative odds ratios (ROR) were estimated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 1,429,909 patients, 992,814 severe exacerbations occurred. In the pre-pandemic period, higher short-term PM2.5 levels were associated with the risk of severe exacerbations (odds ratio [OR], 1.015; 95% confidence interval [CI], 1.011-1.018). During the pandemic period, an inverse association was observed (OR, 0.918; 95% CI, 0.909-0.927; ROR, 0.905; 95% CI, 0.895-0.914). The PM10 association was attenuated (ROR, 0.990; 95% CI, 0.986-0.995). Sensitivity analyses confirmed consistent period differences across comparable PM levels. Differences in PM-associated risks between periods were more pronounced among older adults, patients with a higher comorbidity burden, and those with prior severe exacerbations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; The observed association between ambient PM and severe COPD exacerbations differed between periods. These findings highlight that pandemic-related restrictions and behavioral changes may modify this association, particularly among patients at higher baseline risk. The inverse PM2.5 association during the pandemic may partly reflect missed or delayed recordings of exacerbations occurring on higher-pollution days. A shift toward lower PM2.5 concentrations may also have influenced the estimates if the concentration-response relationship was nonlinear.&lt;/p&gt;&lt;p&gt;Heo J, Park HY, Shin SH, Lee SW, Kim SH, Lee J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.008&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43166792%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Response</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.063</link>
+      <guid isPermaLink="false">pmid:43154726</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Zhou L, Wang K, Zhu M, Luo F&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.063&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154726%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Artificial Pneumothorax Before Medical Thoracoscopy: Is the Technique the Real Issue?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.062</link>
+      <guid isPermaLink="false">pmid:43154725</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Luna-Pardo C, Martínez-Tomás R, Briones-Gómez A, Cases-Viedma E&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.062&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154725%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Baseline Severity Confounding and Selection Bias Limit Serial MRI in Neonatal Bronchopulmonary Dysplasia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.04.065</link>
+      <guid isPermaLink="false">pmid:43154724</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Huang L, Huang X, Cheng G&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.04.065&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154724%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Response</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.015</link>
+      <guid isPermaLink="false">pmid:43154723</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Munidasa S, Higano NS, Willmering MM, Bdaiwi AS, Cordon XH, Elias DB&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.015&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154723%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Response</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.012</link>
+      <guid isPermaLink="false">pmid:43154722</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Collins SÉ, Kirby M, Smith BM, Ali ZH, Fuhr DP, Rowland S&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.012&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154722%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Resolve Vessel Fractions Before Blood Vessel Volume With a Cross-Sectional Area of &lt; 5 mm(2)/Total Vessel Volume Enrichment</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5241</link>
+      <guid isPermaLink="false">pmid:43154721</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Song L, Zhong Y&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5241&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154721%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Response</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.073</link>
+      <guid isPermaLink="false">pmid:43154720</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Yadav Y, Ruchi FNU, Kaul V&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.073&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154720%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Glucagon-Like Peptide-1 Analogue Use and Septic Shock Mortality Rates: Considering Calendar-Time Bias</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.072</link>
+      <guid isPermaLink="false">pmid:43154719</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Wang J&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.072&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154719%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Response</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.009</link>
+      <guid isPermaLink="false">pmid:43154718</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Thomson R, Thornton C&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.009&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154718%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hemoptysis Management in Bronchiectasis Requires Severity-Stratified Positioning of Bronchial Artery Embolization</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5224</link>
+      <guid isPermaLink="false">pmid:43154717</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Ishikawa H, Nishihara T, Watanabe A&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5224&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154717%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Application of Lung Curtain Swing vs Time Graphs in Evaluating Respiratory Mechanics in Pneumothorax</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.003</link>
+      <guid isPermaLink="false">pmid:43154716</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Sim GC, Lim AYH, Ou Yong DCK, Lee CH&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.003&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154716%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A 72-Year-Old Man With Dysphonia, Singultus, and Shortness of Breath</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.030</link>
+      <guid isPermaLink="false">pmid:43154715</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;A 72-year-old man with esophageal adenocarcinoma was evaluated for dysphonia, singultus, and shortness of breath 3 weeks after a 3-hole esophagectomy complicated by a postoperative anastomotic leak requiring stent placement. The leak, noted on postoperative day (POD) 7, was initially managed with antibiotics and enteral nutrition via jejunal access, but a worsening intrathoracic abscess prompted stent placement 1 week later (POD 14). Two days after the stent placement, there was documentation of hoarseness. Fiber-optic endoscopic evaluation of swallowing that day noted aspiration and retrograde flow as well as apparent swelling of the false vocal folds and erythema of the true vocal folds. The patient reported feeling persistently fatigued and febrile since stent placement, and he was ultimately upgraded to the ICU for further management of his tenuous respiratory status. On the day of ICU presentation (POD 22), the patient had a noticeably worse hoarse voice and reported acute onset of palpitations, chills, and feeling as if he could not move air well. He had a persistent cough productive of bilious appearing sputum and hiccupped (singultus) intermittently. At the time of ICU evaluation, the patient had been admitted for the entirety of the 3 consecutive weeks since his operation.&lt;/p&gt;&lt;p&gt;VanderStoep A, Adigun-Bello F, Tisherman SA, Krupnick AS, Kandasamy S, Bergbower EAS&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.030&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154715%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A 27-Year-Old Woman With Intermittent Left Lower Chest Pain Worsening Over the Past 2 Years</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.008</link>
+      <guid isPermaLink="false">pmid:43154714</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;A 27-year-old woman with a history of anxiety and panic disorder presented with a 2-year history of intermittent left lower chest pain.&lt;/p&gt;&lt;p&gt;Iizuka S, Oki T, Nakamura T&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.008&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154714%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Chronic Cough and Unilateral Pleural Thickening in a 65-Year-Old Woman From an Asbestos-Endemic Region</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.043</link>
+      <guid isPermaLink="false">pmid:43154713</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;A 65-year-old woman who did not smoke presented with a 6-month history of persistent dry cough and chronic exertional dyspnea (modified Medical Research Council dyspnea scale grade 1). Her medical history was significant for hypertension, diabetes mellitus, and a long-standing history of frequent recurrent respiratory infections. She was a lifelong resident of an area in Turkey (Elmadag) where environmental asbestos exposure is endemic. Given this environmental background, her imaging findings of left-sided pleural thickening and volume loss had been clinically monitored for several decades as asbestos-related pleuroparenchymal disease.&lt;/p&gt;&lt;p&gt;Şahin AM, Bilgin N, Erol S&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.043&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154713%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Unusual Case of Idiopathic Multicentric Castleman Disease Presenting With Critical Airway Obstruction and Diffuse Cystic Lung Disease</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.02.052</link>
+      <guid isPermaLink="false">pmid:43154712</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;We report a case of idiopathic multicentric Castleman disease (iMCD) presenting with diffuse cystic lung disease and critical airway obstruction. This is the first case of iMCD presenting with airway obstruction to the best of our knowledge. A woman in her 60s presented with exertional dyspnea and hoarseness of voice. CT imaging revealed a right glottic mass, multiple pulmonary nodules, diffuse lung cysts, and supradiaphragmatic lymphadenopathy. Fifteen years earlier, she was evaluated for bilateral lung nodules but was lost to follow-up. She was diagnosed with idiopathic multicentric Castleman disease. IV tocilizumab and prednisolone were initiated. Subsequent CT imaging after treatment showed reduction in glottic mass, bilateral pulmonary nodules, and lymphadenopathy. This illustrates the pulmonary changes over 15 years in untreated iMCD, with initial pulmonary nodules evolving into diffuse cysts. High index of suspicion, early diagnosis, and timely treatment are key to improving outcomes before irreversible parenchymal destruction sets in.&lt;/p&gt;&lt;p&gt;Yi Ng SJ, Limei P, Mei Luan VL&lt;br/&gt;Case Reports, Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.02.052&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154712%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Corrigendum to: Cistulli PA, Bonsignore MR, Bhindi R. The Paradox of OSA: Harmful Burden or Collateral Benefit for the Heart? CHEST. 2026;170(2):303-305</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.10.020</link>
+      <guid isPermaLink="false">pmid:43154711</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.10.020&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154711%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Corrigendum to: Collins SÉ, Kirby M, Smith BM, et al. A Randomized, Placebo-Controlled, Double-Blind, Crossover Trial of Inhaled Nitric Oxide in Patients With Mild-to-Severe COPD. CHEST. 2026;169(6):1524-1535</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.10.009</link>
+      <guid isPermaLink="false">pmid:43154710</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.10.009&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154710%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Rapid Recovery With Extended Ultra-Oxygenated Preservation Technique: A Pragmatic Solution to the Ethical Controversies in Donation After Circulatory Death Transplantation</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.061</link>
+      <guid isPermaLink="false">pmid:43154709</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Williams AM, Ahmad A, Shah AS, Bacchetta M&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.061&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154709%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vector, Not Volume</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.066</link>
+      <guid isPermaLink="false">pmid:43154708</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Venkataramany BS&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.066&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154708%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Application of Clinical Guidelines From the Global Health Perspective: The Need for Contextual Adaptation</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.052</link>
+      <guid isPermaLink="false">pmid:43154707</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Lamberton CE, Huang YT, Joshi SP, Navuluri N&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.052&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154707%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Between the Scope and the System: Navigating the Early Years of Interventional Pulmonology</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.022</link>
+      <guid isPermaLink="false">pmid:43154706</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Niroula A, Avasarala S&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.022&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154706%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What We Know About Smoking Cessation Still Holds True</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.039</link>
+      <guid isPermaLink="false">pmid:43154705</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Muckler AB, Melzer AC&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.039&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154705%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lung Cancer Screening Works-If Health Systems Can Deliver It</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5228</link>
+      <guid isPermaLink="false">pmid:43154704</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Pirzadeh M&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5228&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154704%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sodium-Glucose Cotransporter-2 Inhibitors May Reduce Risk of COPD Exacerbations and Lung Cancer: It&#x27;s Time for Randomized Controlled Clinical Trials!</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5225</link>
+      <guid isPermaLink="false">pmid:43154703</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Freund O, Aaron SD&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5225&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154703%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comorbid Insomnia and OSA: Harder To Treat, More To Gain?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.017</link>
+      <guid isPermaLink="false">pmid:43154702</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Gaffey AE, Zinchuk A&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.017&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154702%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Innovating OSA Care Delivery: Economic Insights for Health Systems and Policy</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5234</link>
+      <guid isPermaLink="false">pmid:43154701</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Wickwire EM&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5234&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154701%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Small to Notorious Bronchopulmonary Dysplasia: Lung Aeration Is Only 1 Piece of the Puzzle in Small-for-Gestational-Age-Associated Bronchopulmonary Dysplasia</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5232</link>
+      <guid isPermaLink="false">pmid:43154700</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Yeung T, Mohamed A&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5232&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154700%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Early Lung Health and Midlife Cardiopulmonary Risk</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5209</link>
+      <guid isPermaLink="false">pmid:43154699</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Yuan Z, Xie L&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5209&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154699%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond a Threshold: What Does Emphysema Mean in Fibrotic Interstitial Lung Disease?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.008</link>
+      <guid isPermaLink="false">pmid:43154698</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Odeh T, Matson SM&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.06.008&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154698%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Insulin Therapy Initiation in Critically Ill Patients: Why Would Earlier Be Better?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.003</link>
+      <guid isPermaLink="false">pmid:43154697</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Desgrouas M, Barbier F&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.003&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154697%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Should We Treat Septic Shock After Allogeneic Hematopoietic Stem Cell Transplantation in the Multidrug-Resistant Era?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5244</link>
+      <guid isPermaLink="false">pmid:43154696</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Okinaka K&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.07.5244&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154696%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Induction Agents for Critically Ill Patients: Is Early Hemodynamic Stability a Surrogate for Survival?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.046</link>
+      <guid isPermaLink="false">pmid:43154695</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Maia IWA, Besen BAMP&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.046&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154695%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Exacerbation, One Risk Threshold: Simplifying Global Initiative for Chronic Obstructive Lung Disease Group E</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.057</link>
+      <guid isPermaLink="false">pmid:43154694</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Bhatt SP&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.057&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154694%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>But It&#x27;s Only a Little Emphysema and a Little Airflow Obstruction…</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.094</link>
+      <guid isPermaLink="false">pmid:43154693</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Paine R 3rd&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.09.094&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154693%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Size Does Not Fit All: Sex-Specific Artificial Intelligence Models for COPD</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.005</link>
+      <guid isPermaLink="false">pmid:43154692</guid>
+      <pubDate>Tue, 08 Dec 2026 20:54:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Olanipekun T, Diaz AA&lt;br/&gt;Editorial&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.08.005&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154692%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spontaneous-breathing trials with pressure-support ventilation or with a T-piece before extubation in high-risk patients</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.041</link>
+      <guid isPermaLink="false">pmid:43154276</guid>
+      <pubDate>Tue, 08 Dec 2026 19:13:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Spontaneous-breathing trials (SBTs) performed with pressure-support ventilation (PSV) are less challenging than SBTs performed with a T-piece and can facilitate extubation-decision making. Our objective was to determine whether PSV trials may hasten extubation without increased risk of reintubation in patients at high risk of extubation failure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; Could an initial SBT with PSV increase the rate of successful short weaning in high-risk patients?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; Post-hoc analysis of two multicenter clinical trials including high-risk patients (i.e., patients older than 65y or with underlying cardiac/respiratory disease). The primary outcome was the proportion of patients extubated less than 24h after the initial SBT (short weaning) and not reintubated or dead within the seven days following extubation (successful short weaning at day 7).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Out of the 1,610 patients included in the two original clinical trials, 727 (45%) underwent the initial SBT with PSV, while 883 (55%) underwent the initial SBT with a T-piece. The proportion of patients extubated less than 24h after the initial SBT and not reintubated or dead at day 7 was significantly higher with PSV than with a T-piece: 66.0% vs. 59.7% (difference, 6.3%; 95% CI, 1.6 to 11.0; P=0.009). A greater proportion of patients were extubated less than 24h after the initial SBT with PSV (difference, 7.4%; 95% CI, 3.2 to 11.5) while the reintubation rate at day 7 did not differ between groups: 15.3% with PSV and 14.1% with a T-piece (difference, 1.2%; 95 CI, -2.7 to 5.3). The median number of ventilator-free days at day 28 was significantly higher with PSV than with a T-piece (27 days [IQR, 24-27] vs. 27 [IQR, 23-27]; P=0.049).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; In high-risk patients, SBT using PSV significantly hastened extubation without a statistically detectable difference in the reintubation rate, as compared with a T-piece.&lt;/p&gt;&lt;p&gt;Thille AW, Chamblet L, Ragot S, Gacouin A, Mai-Anh N, Ehrmann S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.041&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154276%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Physician Perspectives of Artificial Intelligence to Support Lung Cancer Care: A National Survey</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.043</link>
+      <guid isPermaLink="false">pmid:43154275</guid>
+      <pubDate>Tue, 08 Dec 2026 19:13:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Artificial intelligence (AI) tools could transform lung cancer care. To optimize AI in diagnosing and treating lung cancer, it is critical to understand physician needs and concerns before widespread implementation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; How receptive are physicians to using AI to support lung cancer care decision-making?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; We conducted a nationwide online survey of Veterans Affairs (VA) physicians involved in lung cancer care. Guided by VA&amp;#x27;s Trustworthy AI Framework, the survey characterized impressions of AI overall and in specific scenarios. Multivariable linear regression models tested the hypothesis that increased personal AI use associates with increased excitement and decreased concern about using AI in healthcare. We conducted a rapid qualitative analysis of open-ended responses to identify key themes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Of 1,488 physicians surveyed, 316 (21%) responded, including pulmonologists (54%), medical oncologists (26%), radiation oncologists (9%), and thoracic surgeons (7%). Most respondents (74%) thought AI could improve healthcare outcomes, yet worried AI could cause medical errors (73%), incorrectly estimate health risks in specific populations (84%), and lacks transparent safety and efficacy regulation (73%). Overall, respondents expressed moderate-high excitement (median: 7/10, IQR 3) and concern (median 6/10, IQR 3) about using AI in lung cancer care; physicians with greater personal AI use had significantly greater excitement and lesser concern. Across lung cancer vignettes, physicians required high accuracy (median: 85-95%) to adopt AI in practice, and often deviated from AI recommendations (53-74%) in favor of traditional approaches. Qualitative themes included: AI could improve physician experience by handling routine tasks; AI has not been adequately tested/validated; AI should augment, not replace, physician decision-making; and dedicated training and transparency regarding AI development would increase trust and adoption.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; Physicians demonstrate mixed excitement and concern regarding AI to support lung cancer care; we identified physician needs and suggestions to improve AI uptake in clinical practice.&lt;/p&gt;&lt;p&gt;Rucci JM, Meehan TP Jr, Boama-Nyarko E, Abdulkerim H, Engle RL, Shin M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.043&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154275%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Plasma Cell-Free DNA Multi-omics Refines Risk Stratification of Lung-RADS 4B/4X Nodules in Screening-Eligible People With Smoking Histories: A Prospective Multicenter Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.005</link>
+      <guid isPermaLink="false">pmid:43154274</guid>
+      <pubDate>Tue, 08 Dec 2026 19:13:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Non-invasive risk stratification of pulmonary nodules remains an unmet need in screening-eligible people with smoking histories. Plasma cell-free DNA (cfDNA) profiling is promising, yet tumor-derived signals are limited in early-stage disease and may be obscured by smoking-related alterations also present in benign controls.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; Does a genome-wide cfDNA multi-omics classifier improve risk stratification of Lung-RADS 4B/4X nodules beyond clinical prediction models?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; This multicenter prospective study enrolled participants aged 50-80 years with ≥20 pack-years of smoking and a Lung-RADS 4B/4X nodule corresponding to clinical stage IA if malignant. Plasma cfDNA underwent whole-genome methylation sequencing to extract methylation, fragmentation, and copy-number features. Modality-specific scores were combined into the Cancer Signature Ensemble (CSE) score, which was integrated separately with Brock and Mayo Clinic scores to generate CSE Plus models. Discrimination, incremental predictive value, calibration, reclassification, and decision-analytic net benefit were evaluated in a held-out test set.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Three hundred ten participants (190 with lung cancer and 120 with benign nodules) were randomly split into training (n=180) and held-out test sets (n=130). In the test set, CSE Plus (Brock) yielded an AUC of 0.80 (95% CI, 0.73-0.88) versus 0.76 (0.68-0.84) for Brock alone, with an integrated discrimination improvement (IDI) of 0.08 (0.04-0.12; P&amp;lt;0.001). CSE Plus (Mayo) yielded an AUC of 0.80 (0.73-0.88) versus 0.75 (0.66-0.83) for Mayo Clinic; the IDI was 0.02 (-0.03-0.07; P=0.499). CSE Plus (Brock) demonstrated acceptable internal calibration (calibration intercept, 0.02; slope, 1.28). Decision curve analysis showed higher standardized net benefit than Brock alone at most thresholds. CSE Plus (Brock) further stratified most Brock-defined intermediate-risk nodules into low- and high-risk categories.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; Integration of a cfDNA-based multi-omics classifier with the Brock model provided incremental predictive information and may support risk stratification of Lung-RADS 4B/4X nodules in screening-eligible people with smoking histories. External validation is required.&lt;/p&gt;&lt;p&gt;Park JY, Jeong S, Kim YW, Oh HJ, Lee SY, Park YS&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.005&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43154274%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Toxic Airborne Exposure in the Modern Warfighter: Contemporary Review for the Treatment Team</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.003</link>
+      <guid isPermaLink="false">pmid:43148844</guid>
+      <pubDate>Mon, 07 Dec 2026 19:14:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Topic importance:&lt;/b&gt; Toxic airborne exposures are common during military conflicts. Exposures to Burn Pits during recent conflicts have led to development of health registries and congressional funding for screening Veterans for exposures and ensuring access to care. Despite these efforts, data regarding presentation and the proper evaluation are sparse or conflicting. We present a contemporary review of airborne exposures, highlight current clinical guidance, and discuss next steps in the development of data-driven care for the modern warfighter.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Review findings:&lt;/b&gt; Military service members and Veterans may experience various respiratory complaints following toxic airborne exposures, and some may develop associated respiratory disease. Several evaluation strategies have been proposed, incorporating multidisciplinary testing and evaluation. Based on retrospective data and case reports, it is likely that airborne exposures affect long-term health outcomes. However, the interpretation of available data is limited because it is largely retrospective and observational, and there are disparities between subjective symptoms and objective assessment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; Continued registry participation, paired with thoughtful evaluation, will assist in generation of data-driven, patient-centered care with respect to long-term outcomes related to toxic airborne exposures.&lt;/p&gt;&lt;p&gt;Scott B, Ward E, Kucera J, Young R, Antevil J, Trachiotis G&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.12.003&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43148844%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Incidental Pulmonary Nodule Lung Cancer Risk Prediction: A Large Cohort Analysis from Two Veterans Affairs Health Care Systems</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.038</link>
+      <guid isPermaLink="false">pmid:43143174</guid>
+      <pubDate>Sat, 05 Dec 2026 19:29:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Clinicians use the predicted risk that an incidental pulmonary nodule is lung cancer when making clinical decisions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Research question:&lt;/b&gt; What are the performance characteristics of two pulmonary nodule lung cancer risk prediction models in an independent cohort and what are their limitations?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Study design and methods:&lt;/b&gt; We performed a retrospective observational study of patients from two Veterans Affairs health care systems. Patients were identified using a structured search of radiology data codes for incidental pulmonary nodules. We abstracted data regarding patients, the characteristics of their most-suspicious nodule (MSN), and lung cancer diagnosis when applicable. We used the Gould and Brock pulmonary nodule lung cancer risk prediction models to evaluate discrimination using area under the curve (AUC), calibration, and classification accuracy measures for the cohort.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Of the 2,679 participants with nodules detected from 2008 to 2016 with a mean (±SD) follow-up of 5.0 (±1.8) years, 207 (7.7%) were diagnosed with lung cancer. Of those with lung cancer, 154 (74%) developed from the index MSN and 53 (26%) from a source other than their MSN. Of these 154 participants, 74 (48%) were diagnosed at Stage I or II, 58 (38%) were diagnosed with Stage III, IV, or were missing stage information less than six months after nodule identification. Importantly, 22 (14%) of the 154 had a potentially consequential delayed diagnosis as they had Stage III, IV, or missing stage more than six months after initial MSN detection. Only the Brock model had reasonable discrimination (AUCs = 0.91 - 0.92), calibration, and classification accuracy measures.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interpretation:&lt;/b&gt; A substantial number of patients developed lung cancer from a source other than their MSN and some patients whose MSN was cancer may have had a consequential delayed diagnosis. The Brock model showed adequate performance and our findings highlight future directions for prediction models.&lt;/p&gt;&lt;p&gt;Slatore CG, Hooker ER, Rihawi A, Shull S, Golden SE, Chang CH&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.038&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43143174%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Approaching AMA Discharges with a Collaborative Discharge Organizational Focus to Increase Opportunities for Shared Decision-Making</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.039</link>
+      <guid isPermaLink="false">pmid:43143173</guid>
+      <pubDate>Sat, 05 Dec 2026 19:29:00 +0000</pubDate>
+      <category>Chest</category>
+      <description>&lt;p&gt;Against medical advice (AMA) discharges, or discharges before medically advised (BMA), pose challenges to patient-provider relationships across care settings, including critical care. Although there are many critiques of these discharges and suggestions for how to handle them, we propose that they should be addressed by applying a collaborative discharge approach at an institutional level. This approach includes a comprehensive, organizational process designating clear roles and responsibilities for various members of the clinical team. Here we present guidance based on one institution&amp;#x27;s approach that focuses on collaboration and compromise. A collaborative BMA discharge results in greater opportunity to achieve ethics-related goals of honoring patient wishes, mitigating harms, and preserving therapeutic alliances. While patient-requested discharges always present unique challenges, this collaborative approach is suited to help all parties better understand each other&amp;#x27;s interests, opening pathways to more acceptance and less moral distress over time.&lt;/p&gt;&lt;p&gt;Tarsney PS, Hutchison PJ&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.chest.2026.11.039&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43143173%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

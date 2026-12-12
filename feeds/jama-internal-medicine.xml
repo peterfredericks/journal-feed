@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JAMA Internal Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/jama-internal-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in JAMA Internal Medicine</description>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:21 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>When Are Open-Label Trials the Right Choice?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6386</link>
+      <guid isPermaLink="false">pmid:43147584</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This Guide to Statistics and Methods provides an overview of open-label trials, detailing when they may have benefits and when they may present challenges, and considers how these factors may have impacted a randomized clinical trial on buprenorphine use during pregnancy.&lt;/p&gt;&lt;p&gt;Kahan BC, Bi D, Devane D&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6386&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147584%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLT2 Inhibitors Across Heart Failure Risk in Type 2 Diabetes</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6432</link>
+      <guid isPermaLink="false">pmid:43147578</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Sodium-glucose cotransporter 2 inhibitors (SGLT2is) are recommended as preventive therapy for selected patients at risk of heart failure (HF). Whether predicted HF risk can help target their use remains uncertain.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To assess whether the relative and absolute benefits and harms associated with SGLT2i initiation vary by predicted HF risk.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design, setting, and participants:&lt;/b&gt; This active-comparator, new-user cohort study used UK Clinical Practice Research Datalink Aurum data linked to hospital and mortality records. Adults with type 2 diabetes and no prior cardiovascular disease who initiated treatment between January 1, 2013, and January 1, 2020, were included. Data were analyzed from February 2026 to September 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Exposures:&lt;/b&gt; Initiation of SGLT2i vs dipeptidyl peptidase 4 inhibitor (DPP-4i) therapy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Main outcomes and measures:&lt;/b&gt; The primary outcome was incident HF. Secondary outcomes were myocardial infarction, stroke, and major adverse cardiovascular events (MACEs); safety outcomes were genital infection, diabetic ketoacidosis, and peripheral arterial disease. Intention-to-treat analyses used inverse probability of treatment weighting. Relative associations were estimated as cause-specific hazard ratios (HRs) using weighted Cox models. Absolute risk differences were calculated from weighted Aalen-Johansen estimates of 3-year cumulative incidence, accounting for competing deaths. Wald tests assessed heterogeneity on both scales across 10-year Predicting Risk of Cardiovascular Disease Events-Heart Failure (PREVENT-HF) risk groups: low (&amp;lt;5%), intermediate (5% to &amp;lt;10%), and high (≥10%).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; The analysis included 107 419 patients (34 499 SGLT2i and 72 920 DPP-4i initiators; mean [SD] age, 58.0 [12.2] years; 60 457 [56.3%] men and 46 962 [43.7%] women; median [IQR] follow-up, 3.2 [1.9-4.8] years). The weighted 3-year cumulative incidence of HF was 2.11% with SGLT2is and 2.86% with DPP-4is. SGLT2i initiation was associated with lower hazards of HF (HR, 0.76; 95% CI, 0.69-0.84), stroke (HR, 0.80; 95% CI, 0.72-0.91), and MACE (HR, 0.84; 95% CI, 0.79-0.90), and higher hazards of genital infection (HR, 1.67; 95% CI, 1.59-1.76) and diabetic ketoacidosis (HR, 1.24; 95% CI, 1.03-1.50). There were no clear associations for myocardial infarction (HR, 1.01; 95% CI, 0.90-1.12) or peripheral arterial disease (HR, 0.90; 95% CI, 0.80-1.01). Heterogeneity in HRs across HF risk groups was observed only for genital infection. Genital infection HRs increased from 1.49 (95% CI, 1.35-1.65) in the low-risk group to 1.61 (95% CI, 1.47-1.76) and 1.88 (95% CI, 1.74-2.03) in the intermediate- and high-risk groups (P for heterogeneity &amp;lt; .001). Absolute risk reductions (ARRs) for HF were greater at higher predicted HF risk (low-risk group ARR, -0.01; 95% CI, -0.31 to 0.29 percentage points [pp]; intermediate-risk group ARR, 0.25; 95% CI, -0.12 to 0.61 pp; high-risk group ARR, 0.96; 95% CI, 0.49 to 1.42 pp; P = .003), and ARRs for MACEs were greater at higher predicted HF risk (low-risk group ARR, -0.16; 95% CI, -0.63 to 0.31 pp; intermediate-risk group ARR, 0.77; 95% CI, 0.22-1.32 pp; high-risk group ARR, 1.03; 95% CI, 0.35-1.72 pp; P = .005). Absolute risk differences for safety outcomes did not vary significantly across groups.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; In this cohort study, relative associations were largely consistent across HF risk groups, whereas absolute cardiovascular benefits were greater at higher predicted HF risk, supporting a risk-based approach to primary prevention with SGLT2i therapy. This approach is further supported by the absence of greater absolute safety risks at higher predicted HF risk levels.&lt;/p&gt;&lt;p&gt;Fan Z, Bidel Z, Zeng G, Wamil M, Yang Q, Lian J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6432&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147578%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Etiologies of Viral Respiratory Infections in Residents of US Skilled Nursing Facilities</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6452</link>
+      <guid isPermaLink="false">pmid:43147569</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Residents of skilled nursing facilities (SNFs) are at increased risk of severe illness and complications from viral respiratory tract infections (RTIs), but characterization of viral RTIs other than SARS-CoV-2 and influenza in SNFs is limited. Testing residents of SNFs with multipathogen respiratory panels (MRPs) can improve understanding of the etiology, clinical characteristics, and outcomes of RTI.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To describe the etiology, clinical characteristics, and outcomes of suspected RTIs among residents of SNFs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design, setting, and participants:&lt;/b&gt; In this cross-sectional study, RTI surveillance was implemented from February 2024 to May 2025 in up to 40 SNFs across 8 US states, with facility participation increasing over time. SNF residents with 1 or more new or worsening respiratory symptoms underwent nasal swab collection within 5 days from symptom onset. Nasal swabs were tested with MRPs capable of detecting 13 viruses and 2 bacteria. Demographic characteristics, respiratory symptoms, preexisting medical conditions, RTI treatments, and outcomes of 30-day hospitalization and death were obtained from SNF electronic medical records. The association was assessed between respiratory symptoms and RTI pathogen detection by calculating sensitivity, specificity, and the Youden J statistic (sensitivity + specificity - 1). Analyses were conducted at the suspected RTI episode level.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Main outcomes and measures:&lt;/b&gt; The primary outcomes were RTI symptoms, treatment, 30-day hospitalization, and death, overall and by MRP test result.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 1875 suspected RTI episodes in 1506 unique residents of SNFs (median [IQR] age at episode, 81.0 [73.0-87.0] years; 1252 episodes among female residents [67%]), a virus was detected in 980 episodes (52%). Respiratory symptoms showed poor accuracy for any pathogen detection (Youden J range, -0.1 to 0.2). For episodes in which a virus was detected, SARS-CoV-2 was the most common viral RTI (502 episodes [51%]) followed by rhinovirus or enterovirus (141 [14%]), influenza A virus (121 episodes [12%]), and human coronaviruses 229E, HKU1, NL63, or OC43 (108 episodes [11%]). Viruses other than SARS-CoV-2 or influenza were associated with 389 suspected RTIs (21%) and 48 hospitalizations (23%). SARS-CoV-2 accounted for the most hospitalizations (41 suspected RTI episodes [8%]), whereas the highest proportions of suspected RTIs resulting in hospitalization occurred from detected human metapneumovirus (10 of 54 episodes [19%]) and human parainfluenza viruses (9 of 38 episodes [24%]).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; Results of this cross-sectional study suggest that among residents with suspected RTIs who had a detectable viral infection, SARS-CoV-2 remained the predominant pathogen; however, viruses without routine testing and with limited preventives or therapeutics were associated with increased morbidity. These findings support continued efforts to improve prevention, surveillance, and treatment strategies for respiratory viral infections in SNFs.&lt;/p&gt;&lt;p&gt;Hernandez-Romieu AC, Rebolledo PA, Harris TG, Fridkin SK, Crnich CJ, Abul Y&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6452&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147569%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Who May Benefit From Multicancer Early Detection Testing?-Reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5588</link>
+      <guid isPermaLink="false">pmid:43147566</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Bermúdez-Guzmán L&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5588&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147566%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Errors in Methods, Citations, and eTable 2</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6751</link>
+      <guid isPermaLink="false">pmid:43147555</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Journal Article, Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6751&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147555%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Who May Benefit From Multicancer Early Detection Testing?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5585</link>
+      <guid isPermaLink="false">pmid:43147551</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Polilli E, Della Rocca Y&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5585&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147551%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Including Older Adults in Tobacco Control Research, Policy, and Practice</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6298</link>
+      <guid isPermaLink="false">pmid:43147550</guid>
+      <pubDate>Mon, 07 Dec 2026 11:47:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This Viewpoint discusses the importance of giving greater attention to older adults in tobacco control research, policy, and clinical practice.&lt;/p&gt;&lt;p&gt;Kleykamp BA, Galiatsatos P, Zisman-Ilani Y&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6298&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147550%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Accelerated Idioventricular Rhythm</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5357</link>
+      <guid isPermaLink="false">pmid:43147549</guid>
+      <pubDate>Mon, 07 Dec 2026 11:47:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This case report describes a patient in his 80s with a long-standing history of hypertension and diabetes who previously presented with atrial fibrillation and an incomplete left bundle branch block.&lt;/p&gt;&lt;p&gt;Tomcsányi J, Tomcsányi K&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.5357&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147549%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Toward Risk-Based Prescribing of SGLT2 Inhibitors for Heart Failure Prevention in Diabetes</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6440</link>
+      <guid isPermaLink="false">pmid:43147547</guid>
+      <pubDate>Mon, 07 Dec 2026 11:47:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Chaitoff A, Anderson TS&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6440&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147547%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Understanding Respiratory Infections in Nursing Homes</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6460</link>
+      <guid isPermaLink="false">pmid:43147546</guid>
+      <pubDate>Mon, 07 Dec 2026 11:47:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Shi S, Grady D&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6460&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43147546%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
