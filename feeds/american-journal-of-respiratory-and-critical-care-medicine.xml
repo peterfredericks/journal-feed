@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AJRCCM</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/american-journal-of-respiratory-and-critical-care-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in AJRCCM</description>
+    <lastBuildDate>Sat, 19 Dec 2026 11:58:02 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Ventilator adjustments during VV-ECMO initiation and their association with mortality in ARDS</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag681</link>
+      <guid isPermaLink="false">pmid:43212754</guid>
+      <pubDate>Sat, 19 Dec 2026 01:52:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Rationale:&lt;/b&gt; During veno-venous extracorporeal membrane oxygenation (VV-ECMO), gas exchange becomes largely independent of lung function. This allows clinicians to liberally adjust ventilator settings to achieve (ultra-)protective ventilation. How ventilator settings should be adjusted after VV-ECMO initiation remains uncertain.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objectives:&lt;/b&gt; To assess the association of ventilator adjustments upon VV-ECMO initiation with in-hospital mortality.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; Retrospective study of adult patients with acute respiratory distress syndrome (ARDS) undergoing VV-ECMO (2007 to 2025). Ventilator adjustments were assessed before and after VV-ECMO initiation (±6 hours) using adjusted logistic regression with restricted cubic splines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements and main results:&lt;/b&gt; Of 1,095 VV-ECMO patients, the primary analysis included 484 patients cannulated at the study center. Upon VV-ECMO initiation, driving pressure (median adjustment -5.0cmH2O, IQR -8.1 to -2.0) and respiratory rate (-5.0bpm, -10.0 to 0.0) were reduced. PEEP remained comparable (0.0cmH2O, -2.0 to 0.0). Following a U-shaped association, moderate reductions in driving pressure were associated with lower mortality (nadir -5.4cmH2O, P = .006). In contrast, reductions in PEEP may be associated with higher mortality (P = .018). Adjustments in respiratory rate (P = .71) and mechanical power (P = .14) were not associated with mortality.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; Among patients with ARDS undergoing VV-ECMO, moderate reductions in driving pressure were associated with lower mortality, and reductions in PEEP may be associated with higher mortality. These hypothesis-generating findings may reflect modifiable treatment effects or identify prognostically different physiological phenotypes. Therefore, they now require prospective interventional evaluation before they can justify changes in practice.&lt;/p&gt;&lt;p&gt;Felber J, von Wedel D, Ramezani P, Pensier J, Shay D, Thiele M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag681&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43212754%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag680</link>
+      <guid isPermaLink="false">pmid:43209816</guid>
+      <pubDate>Fri, 18 Dec 2026 09:03:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS). Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients. In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward. This report summarizes the meeting&amp;#x27;s conclusions. Priorities include expanding trials to under-studied populations and pathogens; directly comparing corticosteroid strategies (agent, combination with fludrocortisone, timing, and duration) within existing platform trials; adopting patient-centered outcomes such as days alive and out of hospital, hierarchical composite endpoints, and long-term functional recovery; prospectively coordinating trials through shared research agendas, common data models, harmonized outcomes and biological sampling, and prespecified federated analyses; integrating mechanistic, preclinical, and observational evidence with clinical trials; and embedding biomarker-based endotyping to enable precision use of corticosteroids. Addressing these priorities collaboratively will be needed to determine who benefits from corticosteroids, which regimen is best, and when oral agents suffice.&lt;/p&gt;&lt;p&gt;Ho JC, Rudd KE, Angus DC, Annane D, Burns KEA, Dos Santos CC&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag680&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43209816%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aroxybutynin-Atomoxetine (AD109) for Obstructive Sleep Apnea: Physiologic Efficacy, Durability and Tolerability of Sustained Treatment</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag660</link>
+      <guid isPermaLink="false">pmid:43209797</guid>
+      <pubDate>Fri, 18 Dec 2026 09:03:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Mehra R&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag660&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43209797%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Primary Biphasic Pulmonary Synovial Sarcoma Presenting with Retrosternal Pain</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag675</link>
+      <guid isPermaLink="false">pmid:43207408</guid>
+      <pubDate>Fri, 18 Dec 2026 02:23:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Lai B&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag675&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43207408%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Accuracy of SpO2:FiO2 Classification and Asymmetric Overclassification Driven by Hyperoxemia Under the New Global Definition of ARDS</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag652</link>
+      <guid isPermaLink="false">pmid:43207332</guid>
+      <pubDate>Fri, 18 Dec 2026 01:33:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Kwon S, Giovannucci E, Cole D, Bovik A, Legrand M, Cannesson M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag652&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43207332%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Skin Pigmentation, Pulse Oximetry Bias, and Hypopnea Detection in Obstructive Sleep Apnea: Should Scoring Rules Depend on Oxygen Desaturation?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag682</link>
+      <guid isPermaLink="false">pmid:43207326</guid>
+      <pubDate>Fri, 18 Dec 2026 01:32:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Parekh A, Sabil A&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag682&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43207326%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aroxybutynin/atomoxetine (AD109) for obstructive sleep apnea: pooled analysis of the phase 3 SynAIRgy and LunAIRo trials</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag651</link>
+      <guid isPermaLink="false">pmid:43207291</guid>
+      <pubDate>Fri, 18 Dec 2026 01:03:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Rationale:&lt;/b&gt; Patients with obstructive sleep apnea (OSA) experience upper airway obstruction due to loss of upper airway muscle tone during sleep. AD109 (oral aroxybutynin 2.3mg/atomoxetine 75mg) targets this underlying neuromuscular dysfunction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objectives:&lt;/b&gt; Evaluate AD109 efficacy/safety by pooled analysis of two AD109 phase 3 randomized trials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; Adults with mild-to-severe OSA who were intolerant to/refused positive airway pressure therapy were randomized 1:1 to AD109 or placebo for 26 (SynAIRgy)/51 (LunAIRo) weeks. Primary endpoint was apnea-hypopnea index (AHI) change from baseline to week 26. Secondary endpoints included proportion of participants with ≥50% AHI reduction, change in hypoxic burden (HB), oxygen desaturation index (ODI), and patient-reported outcomes of fatigue. Safety was also assessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements and main results:&lt;/b&gt; 1299 participants were randomized (AD109, n=648; placebo, n=651). Median baseline AHI was 19.6 events/h with 36.2% mild, 37.3% moderate, and 26.5% severe OSA. At week 26, mean AHI treatment difference was -4.0 events/h (95%CI, -5.6 to - 2.5; P&amp;lt;0.0001) representing a model-estimated 39.3% vs 12.6% reduction (with placebo) from baseline (P&amp;lt;0.0001). The proportion of participants with ≥50% AHI reduction at week 26 was 30.2% with AD109 vs 19.1% with placebo. The AHI improvement with AD109 was generally consistent across subgroups on treatment. AD109 improved HB/ODI versus placebo and reduced fatigue among participants with baseline excessive daytime sleepiness. Discontinuation rates due to adverse events (AEs) were 25.0% (AD109) and 6.7% (placebo). Most common AEs with AD109 were dry mouth, insomnia, impaired urinary outflow, and nausea with no serious treatment-related AEs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; AD109 improved airway obstruction/oxygenation in adults with mild-to-severe OSA with an acceptable safety profile. AD109 may become a new treatment option for OSA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Clinical trials registration:&lt;/b&gt; www.clinicaltrials.gov (NCT05813275 [SynAIRgy], NCT05811247 [LunAIRo]).&lt;/p&gt;&lt;p&gt;Patel SR, Farkas R, Taranto-Montemurro L, Cronin J, Gell LK, Pho H&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag651&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43207291%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Will dupilumab prevent disease progression in patients with COPD and type 2 inflammation?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag676</link>
+      <guid isPermaLink="false">pmid:43199354</guid>
+      <pubDate>Wed, 16 Dec 2026 22:02:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Burgel PR&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag676&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43199354%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lung Health and Winter Weather: Facts for Clinicians and Tips for Patients</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag669</link>
+      <guid isPermaLink="false">pmid:43188724</guid>
+      <pubDate>Tue, 15 Dec 2026 01:24:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Pasnick S, Collins B, Gross J, Jamil S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag669&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43188724%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Next Era of Obstructive Sleep Apnea Care: Precision Diagnostics and Targeted Treatment</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag661</link>
+      <guid isPermaLink="false">pmid:43187050</guid>
+      <pubDate>Mon, 14 Dec 2026 19:44:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Kimoff RJ&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag661&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43187050%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Refining antibiotic timing measures in sepsis</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag674</link>
+      <guid isPermaLink="false">pmid:43182992</guid>
+      <pubDate>Mon, 14 Dec 2026 06:53:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Prescott H&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag674&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43182992%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Increased IL-13 expression associates with small airway remodeling in COPD</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag648</link>
+      <guid isPermaLink="false">pmid:43182981</guid>
+      <pubDate>Mon, 14 Dec 2026 06:53:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Higham A, Li J, Booth S, Dungwa J, Cunoosamy D, Soliman M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag648&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43182981%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ILA as a Preclinical Phase of CTD-ILD</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag672</link>
+      <guid isPermaLink="false">pmid:43179228</guid>
+      <pubDate>Sat, 12 Dec 2026 09:03:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Yuasa M, Watanabe S, Shimosaki R, Murota W, Yano S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag672&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43179228%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A New Narrative on COPD and a Call to Action from GOLD</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag670</link>
+      <guid isPermaLink="false">pmid:43179212</guid>
+      <pubDate>Sat, 12 Dec 2026 08:42:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Agusti A, Roche N, Criner GJ, Halpin DMG, Aaron SD, Bhatt SP&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag670&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43179212%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reply to Yuasa et al.: ILA as a Preclinical Phase of CTD-ILD</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag673</link>
+      <guid isPermaLink="false">pmid:43179209</guid>
+      <pubDate>Sat, 12 Dec 2026 08:42:00 +0000</pubDate>
+      <category>American journal of respiratory and critical care medicine</category>
+      <description>&lt;p&gt;Podolanczuk AJ, Hunninghake GM, Schwartz DA, Ryerson CJ, all authors of &amp;#x27;Approach to the Evaluation and Management of Interstitial Lung Abnormalities: An Official American Thoracic Society Clinical Statement’&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1093%2Fajrccm%2Faamag673&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43179209%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
