@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Lancet</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/lancet-london-england.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in The Lancet</description>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:07 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Updates to efficacy data in ICONIC-ADVANCE 2</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902297-X</link>
+      <guid isPermaLink="false">pmid:43223211</guid>
+      <pubDate>Mon, 21 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Stein Gold L, Armstrong AW, Bissonnette R, Magnolo N, Vender RB, Sebastian M&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902297-X&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43223211%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Department of Error</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902609-7</link>
+      <guid isPermaLink="false">pmid:43223210</guid>
+      <pubDate>Mon, 21 Dec 2026 18:52:00 +0000</pubDate>
+      <category>Lancet (London, England)</category>
+      <description>&lt;p&gt;Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2FS0140-6736%2826%2902609-7&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43223210%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Intensive Care Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/intensive-care-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in Intensive Care Medicine</description>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:07 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Cellular therapies for ARDS: promising strategies to address translational challenges</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08657-2</link>
+      <guid isPermaLink="false">pmid:43226844</guid>
+      <pubDate>Tue, 22 Dec 2026 11:15:00 +0000</pubDate>
+      <category>Intensive care medicine</category>
+      <description>&lt;p&gt;In preclinical studies of acute respiratory distress syndrome (ARDS), allogenic mesenchymal stromal cells (MSCs) exert a broad range of potentially beneficial immunomodulatory effects, reducing excessive inflammation, decreasing lung oedema, exerting antimicrobial effects, and promoting lung injury resolution and repair. Despite these promising immunomodulatory and reparative mechanisms of action, clinical trials to date have not demonstrated consistent benefit for MSCs in patients with ARDS. Specific translational challenges exist regarding clinical testing of MSC therapies that need to be overcome prior to definitive trials to determine whether MSC therapies exert benefit-or not-for patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS. We focus on emerging cell-free approaches to circumvent the limitations of whole-cell therapies such as extracellular vesicles, engineered nanocarriers, and programmable &amp;#x27;living&amp;#x27; therapeutics, and consider how precision medicine frameworks could optimise patient selection to maximise therapeutic response to better realise the clinical potential of MSC-based interventions in patients with ARDS. Cell-based therapies, particularly mesenchymal stromal cells (MSCs), demonstrate promising immunomodulatory and reparative mechanisms of action but have not shown consistent benefit in patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS.&lt;/p&gt;&lt;p&gt;Salve P, Warren AJM, Rezoagli E, Camprubri-Rimblas M, Li Bassi G, Krasnodembskaya A&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08657-2&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43226844%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>U-PHOENYCS-a universal classification tool for hospital-acquired pneumonia patients</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08703-z</link>
+      <guid isPermaLink="false">pmid:43226843</guid>
+      <pubDate>Tue, 22 Dec 2026 11:15:00 +0000</pubDate>
+      <category>Intensive care medicine</category>
+      <description>&lt;p&gt;Martin FP, Motos A, Roquilly A&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08703-z&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43226843%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cuff-pressure targets and tracheal sealing in MICROINHALO. Author&#x27;s reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08702-0</link>
+      <guid isPermaLink="false">pmid:43222129</guid>
+      <pubDate>Mon, 21 Dec 2026 11:13:00 +0000</pubDate>
+      <category>Intensive care medicine</category>
+      <description>&lt;p&gt;Cutuli SL, De Pascale G, Antonelli M, MICROINHALO study group&lt;br/&gt;Letter&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00134-026-08702-0&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222129%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

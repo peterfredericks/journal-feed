@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JACEP Open</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/journal-of-the-american-college-of-emergency-physicians-open.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in JACEP Open</description>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:07 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Impact of a Clinical Guideline on the Misdiagnosis and Overtreatment of Asymptomatic Bacteriuria in Pregnant Emergency Department Patients: A Retrospective Observational Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100550</link>
+      <guid isPermaLink="false">pmid:43219704</guid>
+      <pubDate>Mon, 21 Dec 2026 04:07:00 +0000</pubDate>
+      <category>Journal of the American College of Emergency Physicians open</category>
+      <description>&lt;p&gt;&lt;b&gt;Objectives:&lt;/b&gt; Screening for and diagnosing asymptomatic bacteriuria (ASB) in pregnancy using urinalysis (UA) is based on the misconception that bacteriuria detected by UA serves as an adequate surrogate for culture-confirmed bacteriuria. In the emergency department (ED), this leads to overuse of UA, diagnostic inaccuracy, and unnecessary antibiotic treatment. We evaluated the impact of implementing a clinical guideline designed to reduce UA-based screening for ASB among pregnant patients who presented to the ED.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; This retrospective observational study included all adult pregnant patients seen at 4 academic EDs over a 12-month period. Patient encounters were divided into preimplementation and postimplementation cohorts, and demographic and clinical data were obtained from electronic medical records.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; A total of 2714 encounters were included. Following guideline implementation, diagnosis of ASB decreased by 75% (from 5.2% to 1.3%), urinary tract infections (UTIs) by 37%, UA utilization by 30%, and antibiotic use by 57%. Urine culture utilization remained stable. One-third of all urine samples were contaminated, including approximately half from patients diagnosed with ASB or UTI.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; A departmental clinical guideline discouraging UA-based screening and diagnosis of ASB in pregnant ED patients successfully reduced misdiagnosis and overtreatment of ASB, as well as UA utilization. The study also highlights the high rate of urine sample contamination among pregnant ED patients diagnosed with ASB or UTI.&lt;/p&gt;&lt;p&gt;Ridelman D, Neha C, Kollman P, Kothari Z, Salvi P, Welch R&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100550&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43219704%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Neglected Tropical Medicine Disease Identified on Ultrasound</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100495</link>
+      <guid isPermaLink="false">pmid:43214014</guid>
+      <pubDate>Sat, 19 Dec 2026 05:36:00 +0000</pubDate>
+      <category>Journal of the American College of Emergency Physicians open</category>
+      <description>&lt;p&gt;Kubena A, Bishop L, Griesmer KB, Thompson M, Burleson S&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100495&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43214014%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

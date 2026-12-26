@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JAMA Internal Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/jama-internal-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in JAMA Internal Medicine</description>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:07 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Errors in Abstract, Figure 1, Results, and Table 2</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.7127</link>
+      <guid isPermaLink="false">pmid:43222232</guid>
+      <pubDate>Mon, 21 Dec 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Journal Article, Published Erratum&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.7127&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222232%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Who Can Decide to Screen Every Patient&#x27;s Record With AI?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6496</link>
+      <guid isPermaLink="false">pmid:43222228</guid>
+      <pubDate>Mon, 21 Dec 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This Viewpoint explores the use of AI models to screen patient records and suggests that these models should meet the standards that are applied to other screening programs before they are implemented.&lt;/p&gt;&lt;p&gt;Mandl KD&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6496&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222228%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6587</link>
+      <guid isPermaLink="false">pmid:43222218</guid>
+      <pubDate>Mon, 21 Dec 2026 11:34:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Opioid-related harms arise from initial, ongoing, and prolonged high-dose opioid prescribing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To assess whether a system-level behavioral intervention changes opioid prescriptions for patients whose risk of dependence or harm could increase.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design, setting, and participants:&lt;/b&gt; This cluster randomized clinical trial of primary care clinics in California and Illinois included opioid-naive, recently exposed, or long-term high-dose opioid encounters with patients 18 years or older. Clinics were randomized to either intervention or control for 18 months, with a 6-month follow-up, between June 2020 and August 2023. Data were analyzed from July 2024 to September 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Intervention:&lt;/b&gt; Electronic health record prompts highlighting opioid history and encouraging public accountability, taper commitments, and justifications for opioid prescribing. The control group performed usual care; all clinicians received guideline education.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Main outcomes and measures:&lt;/b&gt; The primary outcome was difference-in-differences estimates of adjusted mean clinician-week morphine milligram equivalents (MME).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; In 86 clinics, 493 clinicians (334 females [60.2%]) issued 151 276 opioid prescriptions to 27 704 unique patients (mean [SD] age, 62 [16] years; 17 280 female [62.4%]). The preintervention mean clinician-week MME for the control group was 90.55 MME (95% CI, 86.08-95.01) at encounters with opioid-naive or recently exposed patients. The intervention changed MME by -10.76 MME (95% CI, -13.93 to -5.94) during the intervention period and -12.08 MME (95% CI, -14.70 to -7.40) during follow-up; corresponding to 2 fewer 5-mg hydrocodone pills per clinician-week. Among patients receiving long-term high-dose opioids, the preintervention mean clinician-week MME for the control group was 322.06 MME (95% CI, 298.65-345.48). The intervention changed MME by -57.60 MME (95% CI, -72.04 to -34.25) during the intervention period and -51.43 MME (95% CI, -65.98 to -25.71) during follow-up, corresponding to a total reduction of 12 and 10 fewer 5-mg hydrocodone pills, respectively. Adjusted prescription frequency also decreased. For opioid-naive and recently exposed patients, the intervention resulted in 1059 (95% CI, 402-1565) fewer opioid prescriptions during the intervention period and 558 (95% CI, 295-751) fewer during the follow-up period. Among patients receiving long-term high-dose opioids, the intervention resulted in 938 (95% CI, 544-1166) fewer opioid prescriptions during the intervention period and 268 (95% CI, 119-349) fewer during follow-up.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; This cluster randomized clinical trial found that prompts incorporating patient opioid history, accountable justification, and taper commitments decreased targeted and overall opioid prescribing. This behavioral intervention showed promise as a method of restructuring the clinical environment to encourage safer opioid prescribing, but more research is needed to determine its benefit.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trial registration:&lt;/b&gt; ClinicalTrials.gov Identifier: NCT04477304.&lt;/p&gt;&lt;p&gt;Doctor JN, Sullivan MD, Meeker D, Persell SD, Fox CR, Goldsten NJ&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6587&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222218%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6666</link>
+      <guid isPermaLink="false">pmid:43222217</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Importance:&lt;/b&gt; Relapse is common after glucocorticoid therapy for newly diagnosed immune thrombocytopenia (ITP). Low-dose decitabine may restore immune tolerance and promote megakaryocyte maturation, but its efficacy in combination with dexamethasone as first-line treatment for newly diagnosed ITP is unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To determine whether decitabine plus dexamethasone improves sustained platelet response compared with dexamethasone alone in adult patients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design, setting, and participants:&lt;/b&gt; This multicenter, open-label, phase 3 randomized clinical trial enrolled adults 18 years and older with newly diagnosed ITP and platelet counts less than 30 × 103/µL across 19 tertiary medical centers. Patients were block randomized 1:1. Data were collected from September 2018 to December 2023, and data were analyzed from January 2025 to March 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Interventions:&lt;/b&gt; Low-dose decitabine, 3.5 mg/m2, intravenously once daily for 4 consecutive days per cycle for 3 cycles plus high-dose dexamethasone, 40 mg, once daily for 4 consecutive days or high-dose dexamethasone alone.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Main outcomes and measures:&lt;/b&gt; The primary outcome was sustained response at week 24, defined as maintenance of response at each subsequent visit from the first response (platelet count of ≥30 × 103/µL, at least twice the baseline count, without bleeding) through week 24. The secondary outcome was safety.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; A total of 132 patients with newly diagnosed ITP were enrolled and underwent randomization. Five randomized participants were unable to initiate any study-related treatment owing to unexpected regional COVID-19 lockdown. Of 127 patients in the modified intention-to-treat analysis (63 in the decitabine plus dexamethasone group and 64 in the dexamethasone group), 86 (67.7%) were female, and the median (range) age was 51.0 (19.0-75.0) years. At week 24, sustained response was achieved in 43 of 63 patients (68.3%) in the combination group and 25 of 64 patients (39.1%) in the monotherapy group (risk difference, 29.2 percentage points; 95% CI, 12.6-45.8; P = .001). The combination group maintained a significantly higher 48-week sustained response rate (35 of 63 [55.6%] vs 22 of 64 [34.4%]), with a risk difference of 21.2 percentage points (95% CI, 4.3-38.1). The overall frequency of adverse events (grade 1 to 2 and transient) was similar between the groups, with gastrointestinal tract disorders being most common (10 [15.9%] in combination and 8 [12.5%] in monotherapy).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions and relevance:&lt;/b&gt; Findings of this phase 3 randomized clinical trial demonstrate that the addition of decitabine to high-dose dexamethasone for first-line treatment of newly diagnosed ITP resulted in greater sustained response and was well tolerated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trial registration:&lt;/b&gt; ClinicalTrials.gov Identifier: NCT03252457.&lt;/p&gt;&lt;p&gt;Li Y, Mao J, Zhou H, Gao N, Zhou F, Sun Z&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6666&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222217%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why Work Matters to Shoulder Pain Diagnosis and Treatment-Reply</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6063</link>
+      <guid isPermaLink="false">pmid:43222214</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Haas R, Ibounig T, Buchbinder R&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6063&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222214%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Should I Know About Vaginal Estrogen?</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6075</link>
+      <guid isPermaLink="false">pmid:43222211</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This JAMA Internal Medicine Patient Page describes the 3 forms of vaginal estrogen and how they can help treat symptoms of genitourinary syndrome of menopause.&lt;/p&gt;&lt;p&gt;Clifton A, Zhang CM, Gopinath V&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6075&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222211%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cumulative Burden of Behavioral Interventions-When Nudges Become Sludge</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6626</link>
+      <guid isPermaLink="false">pmid:43222208</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Gellad WF&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6626&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222208%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why Work Matters to Shoulder Pain Diagnosis and Treatment</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6066</link>
+      <guid isPermaLink="false">pmid:43222207</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;Descatha A, Jackson JA, Fadel M&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6066&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222207%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Over-the-Counter Vaginal Estrogen for Genitourinary Syndrome of Menopause-Time to Reconsider Access</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6151</link>
+      <guid isPermaLink="false">pmid:43222191</guid>
+      <pubDate>Mon, 21 Dec 2026 11:33:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This Viewpoint offers an argument for making low-dose vaginal estradiol available over the counter for treatment of genitourinary syndrome of menopause.&lt;/p&gt;&lt;p&gt;Goldman M, Bluming AZ&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6151&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222191%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vaginal Estrogen for Genitourinary Syndrome of Menopause</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6078</link>
+      <guid isPermaLink="false">pmid:43222187</guid>
+      <pubDate>Mon, 21 Dec 2026 11:32:00 +0000</pubDate>
+      <category>JAMA internal medicine</category>
+      <description>&lt;p&gt;This Clinical Insights article reviews vaginal estrogen therapy to better equip primary care clinicians in the management of genitourinary syndrome of menopause.&lt;/p&gt;&lt;p&gt;Clifton A, Zhang CM, Gopinath V&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1001%2Fjamainternmed.2026.6078&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43222187%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Journal of Emergency Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/the-journal-of-emergency-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in Journal of Emergency Medicine</description>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:07 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Diagnostic Accuracy of Non-Contrast Computed Tomography and D-Dimer in Cerebral Venous Sinus Thrombosis: A Systematic Review and Meta-Analysis</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.jemermed.2026.09.019</link>
+      <guid isPermaLink="false">pmid:43217901</guid>
+      <pubDate>Sun, 20 Dec 2026 18:04:00 +0000</pubDate>
+      <category>The Journal of emergency medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Cerebral venous sinus thrombosis (CVST) is a rare and severe disorder, whose diagnosis requires either computed tomography (CT) venography, magnetic resonance (MR) venography, or digital subtraction angiography.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objectives:&lt;/b&gt; To conduct a systematic review and meta-analysis on the diagnostic accuracy of D-dimer and non-contrast head CT (NCCT) in suspected CVST.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; We searched PubMed/MEDLINE and Embase from inception to August 2025 and included cross-sectional and diagnostic case-control studies enrolling adult patients with suspected CVST. Index tests were D-dimer and NCCT; reference standards were CT venography, MR venography, or digital subtraction angiography. Risk of bias was assessed with Quality Assessment of Diagnostic Accuracy Studies-2. HSROC and bivariate random effects models produced pooled accuracy estimates. Under the assumption of tests independence, an exploratory combined estimate of diagnostic accuracy was performed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Thirty-three studies (4056 patients, 1279 CVST) were included. In the 11 cross-sectional studies, prevalence ranged from 2% to 59%; whereas in the 22 diagnostic case-control studies, it ranged from 1% to 81.3%. For D-dimer at 500 ng/mL (12 studies), pooled sensitivity was 91.1% (95% confidence intervals [CI] CI 85.9-94.6%) and specificity 83.8% (95% CI 72.9-90.8%), with LR- 0.11 (0.06-0.19). For quantitative NCCT thrombus density around 63 HU (60-66 HU; 10 studies), pooled sensitivity was 80.6% (95% CI 69.4-88.5%) and specificity 96.7% (95% CI 91.5-98.8%), with LR- 0.20 (0.12-0.33).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusions:&lt;/b&gt; In low probability patients, a double negative result (D-dimer and NCCT) may support deferring venography, while venography remains required when suspicion is intermediate or high.&lt;/p&gt;&lt;p&gt;Ramponi G, Moh&amp;#x27;d Jadallah S, Rocchi C, Paganuzzi M, Casazza G, Costantino G&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.jemermed.2026.09.019&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43217901%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
