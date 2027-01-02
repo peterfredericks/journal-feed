@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JACEP Open</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/journal-of-the-american-college-of-emergency-physicians-open.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in JACEP Open</description>
+    <lastBuildDate>Sat, 02 Jan 2027 19:58:27 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>A School-Aged Child With Eye Trauma</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100555</link>
+      <guid isPermaLink="false">pmid:43249259</guid>
+      <pubDate>Mon, 28 Dec 2026 15:32:00 +0000</pubDate>
+      <category>Journal of the American College of Emergency Physicians open</category>
+      <description>&lt;p&gt;Sojar SH, Ruane K&lt;br/&gt;Journal Article, Review&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100555&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43249259%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When and for Whom Can 72-Hour Emergency Department Return Visits Be Predicted? Development and Temporal Validation of Triage-Time Machine Learning Models</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100546</link>
+      <guid isPermaLink="false">pmid:43249203</guid>
+      <pubDate>Mon, 28 Dec 2026 15:30:00 +0000</pubDate>
+      <category>Journal of the American College of Emergency Physicians open</category>
+      <description>&lt;p&gt;&lt;b&gt;Objectives:&lt;/b&gt; The purpose of this study was to determine whether triage-time information alone achieves discrimination for unscheduled 72-hour emergency department (ED) return comparable to that of models using in-stay or postdischarge information, whether machine learning adds value over simply counting recent visits, and how predictive performance is distributed across patients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Methods:&lt;/b&gt; We analyzed 107,831 adult nontrauma ED encounters discharged from a Thai tertiary university hospital between 2020 and 2023. We developed 5 models (logistic regression, random forest, gradient boosting, light gradient boosting machine, and a multilayer perceptron) at 3 predictor tiers defined by data availability timing: triage (level 1), in-stay (level 2), and postdischarge (level 3). Models were trained on 2020 to 2021 data, tuned on 2022 data, and tested on 2023 data, and were benchmarked against a 1-variable logistic regression using the number of ED visits in the prior 3 days. The primary outcome was an unscheduled return to the same ED within 72 hours of the index discharge.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; The random forest model achieved the highest test-set area under the receiver operating characteristic curve (AUROC) at each predictor tier, with an AUROC of 0.763 (95% CI, 0.748-0.779) using triage-time data alone; in-stay and postdischarge data did not improve performance. The final model outperformed the visit count benchmark (0.646; 95% CI, 0.633-0.659) and provided greater net benefit at every threshold. Discrimination was 0.877 among patients with an ED visit in the prior 3 days and 0.674 among those without.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Triage-time information alone predicted 72-hour ED return visits with an AUROC of 0.763, and later in-stay and postdischarge information did not improve discrimination. Performance was concentrated among recent reattenders, constraining deployment to low-cost discharge-time interventions.&lt;/p&gt;&lt;p&gt;Rajborirug P, Techaratsami S, Senachakr P, Vongkulbhisal K, Sitthiprawiat P, Saoraya J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.acepjo.2026.100546&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43249203%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

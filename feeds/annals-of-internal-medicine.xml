@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Annals of Internal Medicine</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/</link>
+    <atom:link href="https://peterfredericks.github.io/journal-feed/feeds/annals-of-internal-medicine.xml" rel="self" type="application/rss+xml"/>
+    <description>New articles in Annals of Internal Medicine</description>
+    <lastBuildDate>Sat, 02 Jan 2027 19:58:27 +0000</lastBuildDate>
+    <ttl>180</ttl>
+    <item>
+      <title>Evaluation of Adjuvant Chemotherapy in Early-Stage Node-Negative Non-Small Cell Lung Cancer : A Quasi-experimental Study</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01115</link>
+      <guid isPermaLink="false">pmid:43250284</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; The 4.0-cm primary tumor threshold to consider adjuvant chemotherapy in early-stage non-small cell lung cancer (NSCLC) was based on exploratory analyses yet still guides clinical consideration of adjuvant therapy and informs adjuvant trial enrollment criteria.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To assess the 4.0-cm threshold for use and survival impact of adjuvant chemotherapy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design:&lt;/b&gt; Regression discontinuity design.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Setting:&lt;/b&gt; Data extracted from SEER-17 (Surveillance, Epidemiology, and End Results Program), 2009 to 2023.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Participants:&lt;/b&gt; Postsurgical patients aged 20 to 70 years with stage I to II NSCLC (N0M0 [American Joint Committee on Cancer 8th Edition Cancer Staging Manual]).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Intervention:&lt;/b&gt; Adjuvant chemotherapy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements:&lt;/b&gt; Overall and NSCLC-specific survival.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 44 837 patients, documented use of adjuvant chemotherapy increased with tumor size, from 4.2% (&amp;lt;3 cm) to 12.7% (3 to &amp;lt;4 cm), 36.2% (4 to &amp;lt;5 cm), and 47.1% (5 to 7 cm). Despite clear discontinuity in adjuvant chemotherapy use around the 4.0-cm threshold, no corresponding discontinuity in survival was observed. For patients marginally crossing this threshold, the estimated increase in absolute 5-year overall survival ranged from 1 (95% CI, -3 to 6) to 4 (95% CI, -5 to 13) percentage points (diagnostic years 2009 to 2018) depending on the method. At 10-year follow-up (diagnostic years 2009 to 2013), the estimated absolute difference in overall survival ranged from -3 (95% CI, -9 to 3) to 1 (95% CI, -9 to 11) percentage point.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Limitations:&lt;/b&gt; The study only applies to node-negative tumors at the 4.0-cm threshold and lacks data for recently approved targeted therapies and immunotherapies. Causal interpretation assumes that confounders vary smoothly across the threshold; this was assessed for observed covariates but was not testable for smoking or performance status.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; The findings suggest that the observed modest increase in use of adjuvant chemotherapy for node-negative, surgically resected NSCLC above the 4.0-cm tumor size threshold did not translate into a measurable survival difference immediately around this threshold.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Primary funding source:&lt;/b&gt; Stanford University (Translational Research and Applied Medicine pilot grant).&lt;/p&gt;&lt;p&gt;Schuessler M, Sverdrup E, Leppert JT, Wakelee HA, Tibshirani R, Wager S&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01115&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43250284%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Association of Endoscopist Performance With Subsequent Colorectal Cancer Risk Across Baseline Colonoscopy Findings</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01108</link>
+      <guid isPermaLink="false">pmid:43250283</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;&lt;b&gt;Background:&lt;/b&gt; Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Objective:&lt;/b&gt; To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Design:&lt;/b&gt; Retrospective cohort study.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Setting:&lt;/b&gt; Kaiser Permanente Northern California.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Patients:&lt;/b&gt; Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Measurements:&lt;/b&gt; A cancer registry was used to ascertain CRC diagnoses. Low detectors had ADRs below 25%, and high detectors had ADRs of at least 25%. Fine-Gray subdistribution hazards models were used to estimate adjusted CRC cumulative incidence functions and multivariable subdistribution hazard ratios comparing patients of low (referent) versus high detectors while accounting for clustering by endoscopist and adjusting for age, sex, race and ethnicity, body mass index, Charlson Comorbidity Index score, tobacco smoking history, alcohol use history, baseline colonoscopy indication, and procedure year.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Results:&lt;/b&gt; Among 137 289 eligible patients, median follow-up time was 8.9 years (IQR, 6.5 to 11.2 years). Adjusted 10-year estimates of CRC cumulative incidence for high versus low detectors were 0.2% versus 0.4% in the no adenoma group (difference, 0.2 percentage point [95% CI, 0.1 to 0.3 percentage point]), 0.3% versus 0.6% in the low-risk adenoma group (difference, 0.3 percentage point [CI, 0.1 to 0.5 percentage point]), 0.2% versus 1.1% in the intermediate-risk adenoma group (difference, 0.9 percentage point [CI, 0.1 to 1.8 percentage point]), and 0.9% versus 1.3% in the high-risk adenoma group (difference, 0.4 percentage point [CI, -0.1 to 1.0 percentage point]). Multivariable CRC subdistribution hazards were consistently lower among patients of high versus low detectors across baseline colonoscopy findings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Limitation:&lt;/b&gt; Unmeasured confounding.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Conclusion:&lt;/b&gt; Higher endoscopist ADR was strongly associated with lower postcolonoscopy CRC incidence across baseline colonoscopy findings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Primary funding source:&lt;/b&gt; National Cancer Institute and Permanente Medical Group.&lt;/p&gt;&lt;p&gt;Lee J, Jensen CD, Merchant SA, Nugent J, Udaltsova N, Hendel J&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-01108&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43250283%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cancer Risk After Colonoscopy: The Endoscopists&#x27; Contribution</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04759</link>
+      <guid isPermaLink="false">pmid:43250282</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Bretthauer M, Jover R&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-04759&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43250282%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Radiographic Glenohumeral Osteoarthritis and Shoulder Symptoms in the General Population</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02882</link>
+      <guid isPermaLink="false">pmid:43250281</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Ibounig T, Järvinen TLN, Raatikainen S, Härkänen T, Sillanpää N, Bensch F&lt;br/&gt;Journal Article&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-02882&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43250281%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Redefining &#x27;enough iron&#x27;</title>
+      <link>https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-05225-IM</link>
+      <guid isPermaLink="false">pmid:43250280</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:00 +0000</pubDate>
+      <category>Annals of internal medicine</category>
+      <description>&lt;p&gt;Colwell J&lt;br/&gt;News&lt;br/&gt;&lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fdoi.org%2F10.7326%2FANNALS-26-05225-IM&quot;&gt;Full text&lt;/a&gt; · &lt;a href=&quot;https://proxy1.library.jhu.edu/login?qurl=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F43250280%2F&quot;&gt;PubMed&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
